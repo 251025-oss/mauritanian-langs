@@ -6,3 +6,4 @@ __pycache__/
 .DS_Store
 backups/*.sql
 backups/*.json
+frontend_code.txt

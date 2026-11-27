@@ -3,6 +3,7 @@ import Layout from "./components/Layout";
 import Languages, { Welcome } from "./pages/Languages";
 import Learn from "./pages/Learn";
 import Lesson from "./pages/Lesson";
+import Study from "./pages/Study";
 import Profile from "./pages/Profile";
 import { useProgress } from "./state/progress";
 
@@ -16,8 +17,12 @@ export default function App() {
         <Route path="/langues" element={<Languages />} />
         <Route path="/profil" element={<Profile />} />
       </Route>
-      {/* La leçon s'affiche en plein écran, sans barre de navigation */}
-      <Route path="/lecon/:index" element={<Lesson />} />
+      {/* Plein écran, sans barre de navigation :
+          /etude/… = leçon (étudier les mots), /lecon/… = pratique (QCM de traduction) */}
+      <Route path="/etude/:courseId/:key" element={<Study />} />
+      <Route path="/lecon/:courseId/:key" element={<Lesson />} />
+      {/* Anciennes adresses /lecon/0 … : retour au parcours */}
+      <Route path="/lecon/:index" element={<Navigate to="/apprendre" replace />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );

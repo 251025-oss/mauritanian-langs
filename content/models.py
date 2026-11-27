@@ -21,7 +21,7 @@ from django.utils import timezone
 
 
 # ============================================================
-# 0. CHOIX COMMUNS + TABLE D'IMPORT BRUTE (inchangée)
+# 0. CHOIX COMMUNS + TABLE D'IMPORT BRUTE (+ cefr_level, french_origin)
 # ============================================================
 
 class LanguageCode(models.TextChoices):
@@ -50,6 +50,9 @@ class MasterPhrase(models.Model):
 
     category = models.CharField(max_length=100, blank=True, default="")
     level = models.CharField(max_length=20, choices=Level.choices, blank=True, default="")
+    # Ajoutés pour les fichiers maîtres (mots_maitre.csv / phrases_maitre.csv)
+    cefr_level = models.CharField(max_length=2, blank=True, default="", db_index=True)  # A1, A2, B1, B2
+    french_origin = models.CharField(max_length=20, blank=True, default="")             # source / automatique
 
     source_name = models.CharField(max_length=255, blank=True, default="")
     source_url = models.URLField(max_length=1000, blank=True, default="")

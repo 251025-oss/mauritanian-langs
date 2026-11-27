@@ -1,0 +1,604 @@
+/* ==========================================================================
+   Linguini — thème « Nuit saharienne » (sombre) + « Blanc lumineux » (clair)
+   À importer dans main.tsx APRÈS l'ancien CSS :  import "./styles/linguini.css";
+   Le thème actif est posé sur <html data-theme="dark|light"> par state/theme.ts.
+   ========================================================================== */
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Baloo+Bhaijaan+2:wght@600;700;800&display=swap");
+
+/* ---------- 1. Couleurs ---------- */
+:root,
+[data-theme="light"] {
+  --lg-bg: #ffffff;
+  --lg-card: #ffffff;
+  --lg-border: #e5e5e5;
+  --lg-ink: #1b2340;
+  --lg-muted: #5f6b7a;
+  --lg-primary: #067f45;
+  --lg-primary-shadow: #045a31;
+  --lg-on-primary: #ffffff;
+  --lg-lock: #ececec;
+  --lg-lock-shadow: #d6d6d6;
+  --lg-sel-bg: #e3f1ff;
+  --lg-sel-border: #5b9be0;
+  --lg-sel-ink: #1f4e8c;
+  --lg-ok-bg: #d7f5e3;
+  --lg-ok-ink: #06703d;
+  --lg-ok-border: #3fa372;
+  --lg-err-bg: #ffe4e4;
+  --lg-err-ink: #b4232a;
+  --lg-err-border: #e5484d;
+  --lg-danger: #c23b3f;
+  --lg-danger-shadow: #8e2226;
+  --lg-gold: #ffc83d;
+  --lg-gold-shadow: #d9a21e;
+  --lg-gold-ink: #7a4e00;
+  --lg-review: #5b5bd6;
+}
+[data-theme="dark"] {
+  --lg-bg: #121a33;
+  --lg-card: #1c2647;
+  --lg-border: #2b3864;
+  --lg-ink: #f3f5fb;
+  --lg-muted: #a9b3d1;
+  --lg-primary: #2bd07f;
+  --lg-primary-shadow: #1c8f55;
+  --lg-on-primary: #0b2416;
+  --lg-lock: #2b3864;
+  --lg-lock-shadow: #202b52;
+  --lg-sel-bg: #1e3466;
+  --lg-sel-border: #5b9be0;
+  --lg-sel-ink: #cfe2ff;
+  --lg-ok-bg: #163b2b;
+  --lg-ok-ink: #7bebb0;
+  --lg-ok-border: #2bd07f;
+  --lg-err-bg: #3d1a22;
+  --lg-err-ink: #ff9ca0;
+  --lg-err-border: #e5484d;
+  --lg-danger: #e5484d;
+  --lg-danger-shadow: #9e2a30;
+  --lg-review: #8b8bf0;
+}
+
+/* ---------- 2. Base : s'applique aussi aux anciennes pages ---------- */
+html,
+body {
+  background: var(--lg-bg) !important;
+  color: var(--lg-ink);
+  font-family: "Nunito", system-ui, sans-serif;
+  transition: background-color 0.25s, color 0.25s;
+}
+[dir="rtl"],
+:lang(ar) {
+  font-family: "Baloo Bhaijaan 2", "Nunito", sans-serif;
+}
+/* Anciennes classes de theme.css, recolorées en mode sombre.
+   (Pour un rendu parfait de l'en-tête et de la barre du bas, voir Layout.tsx.) */
+[data-theme="dark"] .card,
+[data-theme="dark"] .notice,
+[data-theme="dark"] header,
+[data-theme="dark"] nav {
+  background: var(--lg-card) !important;
+  color: var(--lg-ink) !important;
+  border-color: var(--lg-border) !important;
+}
+[data-theme="dark"] .tag {
+  background: var(--lg-border) !important;
+  color: var(--lg-ink) !important;
+}
+[data-theme="dark"] .btn.ghost {
+  background: var(--lg-card) !important;
+  color: var(--lg-primary) !important;
+  border-color: var(--lg-border) !important;
+}
+
+/* ---------- 3. Composants communs ---------- */
+.lg-card {
+  background: var(--lg-card);
+  border: 2px solid var(--lg-border);
+  border-radius: 20px;
+}
+.lg-muted {
+  color: var(--lg-muted);
+}
+.lg-kicker {
+  display: block;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+.lg-chip {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 800;
+  background: color-mix(in srgb, var(--lg-gold) 22%, transparent);
+  color: var(--lg-ink);
+}
+.lg-chip.review {
+  background: color-mix(in srgb, var(--lg-review) 22%, transparent);
+  color: var(--lg-review);
+  margin-bottom: 8px;
+}
+.lg-alert {
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--lg-err-bg);
+  color: var(--lg-err-ink);
+  font-weight: 800;
+  margin: 0 0 14px;
+}
+.lg-bar {
+  display: block;
+  height: 12px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--lg-border);
+}
+.lg-bar > * {
+  display: block;
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.4s ease;
+}
+.lg-bar.primary > * { background: var(--lg-primary); }
+.lg-bar.gold > * { background: var(--lg-gold); }
+.lg-bar.light { background: rgba(0, 0, 0, 0.18); margin-top: 10px; }
+.lg-bar.light > * { background: var(--lg-gold); }
+.lg-bar.dark { background: rgba(0, 0, 0, 0.2); margin-top: 8px; height: 8px; }
+.lg-bar.dark > * { background: var(--lg-gold); }
+
+.lg-btn {
+  flex: 1;
+  min-height: 52px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  border: 2px solid var(--lg-border);
+  background: var(--lg-card);
+  color: var(--lg-muted);
+  font: 900 16px "Nunito", sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 5px 0 var(--lg-border);
+  transition: transform 0.06s, box-shadow 0.06s, filter 0.15s;
+}
+.lg-btn:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 var(--lg-border); }
+.lg-btn.primary {
+  background: var(--lg-primary);
+  border-color: var(--lg-primary);
+  color: var(--lg-on-primary);
+  box-shadow: 0 5px 0 var(--lg-primary-shadow);
+}
+.lg-btn.primary:active:not(:disabled) { box-shadow: 0 1px 0 var(--lg-primary-shadow); }
+.lg-btn.danger {
+  background: var(--lg-danger);
+  border-color: var(--lg-danger);
+  color: #fff;
+  box-shadow: 0 5px 0 var(--lg-danger-shadow);
+}
+.lg-btn:disabled {
+  background: var(--lg-lock);
+  border-color: var(--lg-lock);
+  color: var(--lg-muted);
+  box-shadow: 0 5px 0 var(--lg-lock-shadow);
+  cursor: not-allowed;
+}
+.lg-btn:hover:not(:disabled) { filter: brightness(1.06); }
+.lg-btn:focus-visible,
+.lg-option:focus-visible,
+.lg-node:focus-visible,
+.lg-tile:focus-visible,
+.lg-pair:focus-visible {
+  outline: 3px solid var(--lg-sel-border);
+  outline-offset: 3px;
+}
+
+/* Bouton clair / sombre */
+.lg-theme-btn {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  background: var(--lg-card);
+  color: var(--lg-gold);
+  border: 2px solid var(--lg-border);
+  box-shadow: 0 4px 0 var(--lg-border);
+}
+[data-theme="light"] .lg-theme-btn { color: #4b4fb8; }
+.lg-theme-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--lg-border); }
+
+/* Sélecteur segmenté (langue des questions, apparence) */
+.lg-segment {
+  flex: 1;
+  display: flex;
+  gap: 6px;
+  padding: 5px;
+  border-radius: 16px;
+  background: var(--lg-card);
+  border: 2px solid var(--lg-border);
+}
+.lg-segment button {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--lg-muted);
+  font: 800 14px "Nunito", sans-serif;
+  cursor: pointer;
+}
+.lg-segment button.on {
+  background: var(--lg-primary);
+  color: var(--lg-on-primary);
+}
+
+/* ---------- 4. Page Apprendre (parcours) ---------- */
+.lg-learn { padding-bottom: 40px; }
+.lg-toolbar { display: flex; gap: 10px; align-items: center; margin-bottom: 14px; }
+.lg-goal { display: flex; gap: 14px; align-items: center; padding: 14px 16px; margin-bottom: 18px; }
+.lg-goal-row { display: flex; justify-content: space-between; font-size: 15px; margin-bottom: 8px; }
+.lg-goal-row span { color: var(--lg-muted); font-weight: 700; }
+.lg-loading { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 40px 0; color: var(--lg-muted); font-weight: 800; }
+.lg-loading .lg-fenno { animation: lg-bob 1.2s ease-in-out infinite; }
+
+.lg-level-block { margin-bottom: 18px; }
+.lg-level {
+  width: 100%;
+  display: block;
+  text-align: left;
+  padding: 16px 18px;
+  border: 0;
+  border-radius: 20px;
+  cursor: pointer;
+  background: var(--lg-primary);
+  color: var(--lg-on-primary);
+  box-shadow: 0 5px 0 var(--lg-primary-shadow);
+  font-family: "Nunito", sans-serif;
+}
+.lg-level.locked { background: var(--lg-lock); color: var(--lg-muted); box-shadow: 0 5px 0 var(--lg-lock-shadow); }
+.lg-level-title { display: flex; align-items: center; gap: 8px; font-size: 24px; font-weight: 900; }
+.lg-level-sub { display: block; font-size: 14px; font-weight: 700; opacity: 0.9; }
+
+.lg-unit { margin-top: 22px; }
+.lg-unit-banner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--lg-primary) 88%, #000);
+  color: var(--lg-on-primary);
+}
+[data-theme="light"] .lg-unit-banner { background: #0a8f4f; color: #fff; }
+.lg-unit-banner h3 { margin: 2px 0 0; font-size: 19px; font-weight: 900; }
+.lg-unit-banner.locked { background: var(--lg-lock); color: var(--lg-muted); }
+.lg-unit-banner.done { background: var(--lg-gold); color: var(--lg-gold-ink); }
+
+.lg-path {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 0 8px;
+}
+.lg-step-label {
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lg-muted);
+  border: 2px solid var(--lg-border);
+}
+.lg-node-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.lg-start {
+  position: relative;
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: var(--lg-primary);
+  background: var(--lg-card);
+  border: 2px solid var(--lg-border);
+  animation: lg-bob 1.6s ease-in-out infinite;
+}
+.lg-start::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  width: 12px;
+  height: 12px;
+  background: var(--lg-card);
+  border-right: 2px solid var(--lg-border);
+  border-bottom: 2px solid var(--lg-border);
+  transform: translateX(-50%) rotate(45deg);
+}
+.lg-node-ring {
+  padding: 8px;
+  border-radius: 50%;
+  border: 6px solid color-mix(in srgb, var(--lg-primary) 30%, transparent);
+}
+.lg-node {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform 0.06s, box-shadow 0.06s;
+}
+.lg-node.open { background: var(--lg-primary); color: var(--lg-on-primary); box-shadow: 0 6px 0 var(--lg-primary-shadow); }
+.lg-node.done { background: var(--lg-gold); color: var(--lg-gold-ink); box-shadow: 0 6px 0 var(--lg-gold-shadow); }
+.lg-node.locked { background: var(--lg-lock); color: var(--lg-muted); box-shadow: 0 6px 0 var(--lg-lock-shadow); cursor: not-allowed; }
+.lg-node:active:not(:disabled) { transform: translateY(5px); box-shadow: 0 1px 0 var(--lg-primary-shadow); }
+.lg-node-stars { display: flex; gap: 1px; color: var(--lg-lock-shadow); }
+.lg-node-stars .on { color: var(--lg-gold); }
+.lg-node-mascot { position: absolute; bottom: 0; }
+.lg-node-mascot.left { right: calc(100% + 18px); }
+.lg-node-mascot.right { left: calc(100% + 18px); }
+.lg-chest { display: grid; place-items: center; }
+.lg-chest.open { filter: drop-shadow(0 0 10px color-mix(in srgb, var(--lg-gold) 60%, transparent)); }
+
+/* ---------- 5. Leçon ---------- */
+.lg-lesson {
+  min-height: 100vh;
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--lg-bg);
+  color: var(--lg-ink);
+}
+.lg-center { align-items: center; justify-content: center; gap: 16px; padding: 24px; text-align: center; }
+.lg-lesson-top { display: flex; align-items: center; gap: 14px; padding: 18px 18px 6px; }
+.lg-lesson-top .lg-bar { flex: 1; height: 16px; }
+.lg-icon-btn { border: 0; background: none; color: var(--lg-muted); cursor: pointer; padding: 6px; display: flex; }
+.lg-hearts { display: flex; align-items: center; gap: 4px; font-weight: 900; font-size: 18px; color: var(--lg-err-border); }
+
+.lg-lesson-body { flex: 1; padding: 16px 18px 24px; animation: lg-in 0.25s ease; }
+.lg-ex { display: flex; flex-direction: column; gap: 14px; }
+.lg-ex-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lg-primary);
+}
+.lg-ex-kicker.new { color: var(--lg-review); }
+.lg-ex-kicker.pairs { color: #e89a4c; }
+.lg-ex-kicker.build { color: #2bb5b5; }
+.lg-ex-title { margin: 0; font-size: 24px; font-weight: 900; line-height: 1.2; }
+
+.lg-teach { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 24px 18px; text-align: center; }
+.lg-teach-target { font-size: 38px; font-weight: 900; color: var(--lg-primary); line-height: 1.15; }
+.lg-teach-prompt { font-size: 21px; font-weight: 800; }
+.lg-teach-helper { font-size: 24px; font-weight: 800; color: var(--lg-muted); }
+
+.lg-prompt { padding: 16px 18px; font-size: 24px; font-weight: 900; }
+.lg-options { display: flex; flex-direction: column; gap: 12px; }
+.lg-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: start;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 2px solid var(--lg-border);
+  background: var(--lg-card);
+  color: var(--lg-ink);
+  font: 800 19px "Nunito", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 4px 0 var(--lg-border);
+  transition: transform 0.06s, box-shadow 0.06s, background 0.15s;
+}
+.lg-option:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 var(--lg-border); }
+.lg-option-num {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  color: var(--lg-muted);
+  border: 2px solid var(--lg-border);
+}
+.lg-option.selected,
+.lg-pair.selected { background: var(--lg-sel-bg); border-color: var(--lg-sel-border); color: var(--lg-sel-ink); box-shadow: 0 4px 0 var(--lg-sel-border); }
+.lg-option.good { background: var(--lg-ok-bg); border-color: var(--lg-ok-border); color: var(--lg-ok-ink); box-shadow: 0 4px 0 var(--lg-ok-border); }
+.lg-option.bad,
+.lg-pair.bad { background: var(--lg-err-bg); border-color: var(--lg-err-border); color: var(--lg-err-ink); box-shadow: 0 4px 0 var(--lg-err-border); animation: lg-shake 0.35s; }
+.lg-option.reveal { border-color: var(--lg-ok-border); border-style: dashed; }
+.lg-option:disabled { cursor: default; }
+
+.lg-pairs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 8px; }
+.lg-pairs > div { display: flex; flex-direction: column; gap: 12px; }
+.lg-pair {
+  min-height: 58px;
+  padding: 12px 10px;
+  border-radius: 16px;
+  border: 2px solid var(--lg-border);
+  background: var(--lg-card);
+  color: var(--lg-ink);
+  font: 800 17px "Nunito", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 4px 0 var(--lg-border);
+}
+.lg-pair.done { opacity: 0.35; box-shadow: none; cursor: default; }
+
+.lg-build-prompt { display: flex; align-items: flex-start; gap: 12px; }
+.lg-bubble { padding: 12px 14px; font-size: 19px; font-weight: 800; }
+.lg-build-line {
+  min-height: 64px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border-top: 2px solid var(--lg-border);
+  border-bottom: 2px solid var(--lg-border);
+}
+.lg-bank { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; }
+.lg-tile {
+  padding: 9px 14px;
+  border-radius: 12px;
+  border: 2px solid var(--lg-border);
+  background: var(--lg-card);
+  color: var(--lg-ink);
+  font: 800 18px "Nunito", "Baloo Bhaijaan 2", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 4px 0 var(--lg-border);
+}
+.lg-tile.used { background: var(--lg-lock); border-color: var(--lg-lock); color: transparent; box-shadow: none; }
+
+.lg-lesson-foot,
+.lg-feedback {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 16px 18px 26px;
+  border-top: 2px solid var(--lg-border);
+}
+.lg-feedback { flex-wrap: wrap; border-top: 0; animation: lg-up 0.2s ease; }
+.lg-feedback > div { flex: 1 1 220px; display: flex; flex-direction: column; gap: 2px; }
+.lg-feedback b { font-size: 22px; font-weight: 900; }
+.lg-feedback span { font-size: 16px; font-weight: 800; }
+.lg-feedback.correct { background: var(--lg-ok-bg); color: var(--lg-ok-ink); }
+.lg-feedback.wrong { background: var(--lg-err-bg); color: var(--lg-err-ink); }
+
+/* Écran de fin */
+.lg-result { align-items: center; text-align: center; gap: 14px; padding: 32px 20px; }
+.lg-result h1 { margin: 0; font-size: 30px; font-weight: 900; color: var(--lg-primary); }
+.lg-result-stars { display: flex; align-items: flex-end; gap: 6px; color: var(--lg-lock); }
+.lg-result-stars .on { color: var(--lg-gold); animation: lg-pop 0.5s ease backwards; }
+.lg-result-stars .on:nth-child(2) { animation-delay: 0.15s; }
+.lg-result-stars .on:nth-child(3) { animation-delay: 0.3s; }
+.lg-result-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; width: 100%; max-width: 420px; }
+.lg-stat { border-radius: 16px; overflow: hidden; border: 2px solid; }
+.lg-stat span { display: block; padding: 6px; font-size: 13px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; }
+.lg-stat b { display: block; padding: 12px; font-size: 24px; }
+.lg-stat.gold { border-color: var(--lg-gold); }
+.lg-stat.gold span { background: var(--lg-gold); color: #1b2340; }
+.lg-stat.gold b { color: var(--lg-gold); }
+[data-theme="light"] .lg-stat.gold b { color: var(--lg-gold-ink); }
+.lg-stat.green { border-color: var(--lg-primary); }
+.lg-stat.green span { background: var(--lg-primary); color: var(--lg-on-primary); }
+.lg-stat.green b { color: var(--lg-primary); }
+.lg-recap { width: 100%; max-width: 420px; padding: 14px 16px; text-align: start; display: flex; flex-direction: column; gap: 8px; }
+.lg-recap-row { display: flex; justify-content: space-between; gap: 12px; font-weight: 800; }
+.lg-recap-row span:first-child { color: var(--lg-primary); }
+.lg-result-actions { display: flex; gap: 12px; width: 100%; max-width: 420px; margin-top: 6px; }
+
+/* ---------- 6. Animations (désactivées si l'utilisateur le demande) ---------- */
+@keyframes lg-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes lg-in { from { opacity: 0; transform: translateX(16px); } to { opacity: 1; transform: none; } }
+@keyframes lg-up { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes lg-shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@keyframes lg-pop { 0% { transform: scale(0); } 70% { transform: scale(1.2); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+@media (max-width: 420px) {
+  .lg-node-mascot { display: none; }
+  .lg-teach-target { font-size: 32px; }
+}
+
+/* ---------- 7. Leçon d'étude (cartes) et étiquettes de langue ---------- */
+:root, [data-theme="light"] { --lg-study: #4b4fb8; --lg-study-shadow: #34378a; --lg-on-study: #ffffff; }
+[data-theme="dark"] { --lg-study: #8b8bf0; --lg-study-shadow: #5b5bd6; --lg-on-study: #121a33; }
+
+.lg-node.study.open { background: var(--lg-study); color: var(--lg-on-study); box-shadow: 0 6px 0 var(--lg-study-shadow); }
+.lg-node.study.done { background: color-mix(in srgb, var(--lg-study) 35%, var(--lg-card)); color: var(--lg-ink); box-shadow: 0 6px 0 var(--lg-study-shadow); }
+.lg-node.review { width: 80px; height: 80px; }
+.lg-node.review.open { background: var(--lg-gold); color: var(--lg-gold-ink); box-shadow: 0 6px 0 var(--lg-gold-shadow); }
+
+.lg-lang-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--lg-muted);
+  font-family: "Nunito", sans-serif;
+  direction: ltr;
+  text-align: start;
+}
+.lg-lang-label.options { margin-bottom: -4px; }
+.lg-prompt { display: flex; flex-direction: column; gap: 6px; }
+
+.lg-bar.study > * { background: var(--lg-study); }
+.lg-count { font-weight: 900; color: var(--lg-muted); min-width: 40px; text-align: end; }
+.lg-study .lg-ex-kicker.new { color: var(--lg-study); }
+.lg-btn.study { background: var(--lg-study); border-color: var(--lg-study); color: var(--lg-on-study); box-shadow: 0 5px 0 var(--lg-study-shadow); }
+
+.lg-flashcard {
+  width: 100%;
+  min-height: 300px;
+  margin-top: 6px;
+  padding: 26px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  border-radius: 24px;
+  border: 2px solid var(--lg-border);
+  border-bottom-width: 6px;
+  background: var(--lg-card);
+  color: var(--lg-ink);
+  font-family: "Nunito", sans-serif;
+  cursor: pointer;
+  transition: transform 0.25s;
+}
+.lg-flashcard .lg-lang-label { text-align: center; }
+.lg-flashcard.revealed { cursor: default; animation: lg-flip 0.35s ease; }
+.lg-flash-target { font-size: 40px; font-weight: 900; color: var(--lg-study); line-height: 1.15; }
+.lg-flash-back {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 2px dashed var(--lg-border);
+}
+.lg-flash-prompt { font-size: 24px; font-weight: 800; margin-bottom: 8px; }
+.lg-flash-helper { font-size: 26px; font-weight: 800; color: var(--lg-muted); }
+.lg-flash-hint { margin-top: 18px; font-size: 15px; font-weight: 700; color: var(--lg-muted); }
+.lg-dots { display: flex; justify-content: center; gap: 8px; margin-top: 18px; }
+.lg-dots span { width: 10px; height: 10px; border-radius: 50%; background: var(--lg-border); }
+.lg-dots span.seen { background: color-mix(in srgb, var(--lg-study) 50%, var(--lg-border)); }
+.lg-dots span.on { width: 26px; border-radius: 6px; background: var(--lg-study); }
+
+.lg-recap-3 .lg-recap-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; align-items: center; }
+.lg-recap-3 .lg-recap-row span:last-child { text-align: end; }
+.lg-recap-row.head span { font-size: 12px; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; color: var(--lg-muted) !important; }
+.lg-link { border: 0; background: none; color: var(--lg-muted); font: 800 15px "Nunito", sans-serif; text-decoration: underline; cursor: pointer; }
+
+@keyframes lg-flip { from { transform: rotateY(90deg); } to { transform: none; } }

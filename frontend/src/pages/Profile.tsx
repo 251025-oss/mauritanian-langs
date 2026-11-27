@@ -1,7 +1,10 @@
+import { useState } from "react";
 import { useProgress, today } from "../state/progress";
 import { getLanguage, LANGUAGES, TOTAL_LESSONS } from "../state/languages";
 import { LangBadge } from "../components/Layout";
 import { Bolt, Flame, Target, Trophy } from "../components/Icons";
+import ThemeToggle from "../components/ThemeToggle";
+import { setSoundOn, soundOn, sounds } from "../lib/sounds";
 
 const DAY_LETTERS = ["D", "L", "M", "M", "J", "V", "S"];
 const GOALS = [
@@ -13,6 +16,7 @@ const GOALS = [
 
 export default function Profile() {
   const { state, todayXp, setName, setDailyGoal, reset } = useProgress();
+  const [sound, setSound] = useState(soundOn());
   const accuracy = state.answered ? Math.round((state.correct / state.answered) * 100) : 0;
   const lessonsDone = Object.values(state.completed).reduce((a, b) => a + (b ?? 0), 0);
 
@@ -58,6 +62,25 @@ export default function Profile() {
         </div>
       </div>
 
+      <h2 className="section-title">Apparence</h2>
+      <ThemeToggle full />
+      <div style={{ marginTop: 12 }}>
+        <button
+          type="button"
+          className="lg-btn"
+          style={{ width: "100%" }}
+          aria-pressed={sound}
+          onClick={() => {
+            const next = !sound;
+            setSoundOn(next);
+            setSound(next);
+            if (next) sounds.good();
+          }}
+        >
+          {sound ? "🔊 Sons activés" : "🔇 Sons coupés"}
+        </button>
+      </div>
+
       <h2 className="section-title">Objectif quotidien</h2>
       <div className="stat-grid">
         {GOALS.map((g) => (
@@ -82,10 +105,10 @@ export default function Profile() {
               <div style={{ flex: 1 }}>
                 <div>{l.name}</div>
                 <div className="goal-bar" style={{ height: 10, marginTop: 6 }}>
-                  <div style={{ width: `${(done / TOTAL_LESSONS) * 100}%`, background: "var(--green)" }} />
+                  <div style={{ width: `${Math.min(100, (done / TOTAL_LESSONS) * 100)}%`, background: "var(--green)" }} />
                 </div>
               </div>
-              <span style={{ color: "var(--ink-soft)", fontSize: 14 }}>{done}/{TOTAL_LESSONS}</span>
+              <span style={{ color: "var(--ink-soft)", fontSize: 14 }}>{done} leçon{done > 1 ? "s" : ""}</span>
             </div>
           );
         })}

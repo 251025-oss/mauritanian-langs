@@ -51,7 +51,7 @@ export function Welcome() {
           }}
         />
         <p style={{ color: "var(--ink-soft)", fontWeight: 600, fontSize: 14, marginTop: 24, textAlign: "center" }}>
-          Les questions sont posées en arabe : tu choisis la bonne traduction dans la langue apprise.
+          Les questions sont posées en français ou en arabe : tu choisis la bonne traduction dans la langue apprise.
         </p>
       </main>
     </div>

@@ -1,266 +1,313 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Navigate, useNavigate, useParams } from "react-router-dom";
-import { ApiError, checkAnswer, fetchRandomExercise } from "../api/client";
-import type { CheckAnswerResponse, ExerciseQuestion, LanguageCode } from "../api/types";
-import { getLanguage, QUESTIONS_PER_LESSON } from "../state/languages";
-import { MAX_HEARTS, PERFECT_BONUS, useProgress, XP_PER_CORRECT } from "../state/progress";
-import { Bolt, Check, Cross, Emblem, Heart, Target } from "../components/Icons";
+import { ApiError, fetchLesson } from "../api/client";
+import type { LessonData, PracticeQuestion, TextDir } from "../api/types";
+import { MAX_HEARTS, PERFECT_BONUS, useProgress, XP_PER_LESSON } from "../state/progress";
+import Fenno from "../components/Fenno";
+import { IconClose, IconHeart, IconStar } from "../components/LgIcons";
+import { sounds } from "../lib/sounds";
 
-const LEVEL_LABEL: Record<string, string> = { word: "Mot", phrase: "Expression", sentence: "Phrase", paragraph: "Paragraphe" };
-const PRAISE = ["Excellent !", "Bravo !", "Parfait !", "Bien joué !", "Super !"];
+// ✏️ Pratique : l'algorithme de l'application, la traduction par QCM.
+//   1. reconnaître chaque mot de la leçon (langue apprise -> langue de départ)
+//   2. s'en rappeler (langue de départ -> langue apprise)
+//   3. quelques mots déjà vus
+// Correction dans le navigateur. Une question ratée revient une fois à la fin.
 
-type Phase = "loading" | "answering" | "feedback" | "finished" | "error";
+type Status = "idle" | "correct" | "wrong";
 
-/** Récupère une question jamais vue dans cette leçon (quelques essais, puis on accepte un doublon). */
-async function fetchFresh(lang: LanguageCode, seen: Set<string>) {
-  let q = await fetchRandomExercise(lang);
-  for (let i = 0; i < 3 && seen.has(q.question_id); i++) q = await fetchRandomExercise(lang);
-  return q;
+const PRAISE = ["Excellent !", "Bravo !", "Parfait !", "Très bien !", "Super !"];
+
+/** Comparaison tolérante : sans ponctuation, sans majuscules, espaces normalisés. */
+const norm = (s: string) =>
+  s
+    .normalize("NFC")
+    .replace(/[.,!?؟،;:«»"'…()\-]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+
+function errorMessage(e: unknown) {
+  return e instanceof ApiError ? e.message : "Impossible de charger la pratique.";
+}
+
+function Question({
+  q,
+  lesson,
+  sel,
+  onPick,
+  status,
+}: {
+  q: PracticeQuestion;
+  lesson: LessonData;
+  sel: string | null;
+  onPick: (s: string) => void;
+  status: Status;
+}) {
+  const recognise = q.direction === "t2p";
+  const textDir: TextDir = recognise ? lesson.target_dir : lesson.prompt_dir;
+  const optDir: TextDir = recognise ? lesson.prompt_dir : lesson.target_dir;
+  const textLang = recognise ? lesson.target_name : lesson.prompt_name;
+  const optLang = recognise ? lesson.prompt_name : lesson.target_name;
+  return (
+    <div className="lg-ex">
+      <span className="lg-ex-kicker">
+        {q.review ? "Révision" : recognise ? "Reconnais" : "Rappelle-toi"}
+      </span>
+      <h2 className="lg-ex-title">{q.question}</h2>
+      <div className="lg-card lg-prompt">
+        <span className="lg-lang-label">{textLang}</span>
+        <span dir={textDir}>{q.text}</span>
+      </div>
+      <span className="lg-lang-label options">Réponds en {optLang.toLowerCase()}</span>
+      <div className="lg-options">
+        {q.options.map((o, i) => {
+          let cls = "lg-option";
+          if (sel === o) cls += status === "idle" ? " selected" : status === "correct" ? " good" : " bad";
+          else if (status === "wrong" && norm(o) === norm(q.answer)) cls += " reveal";
+          return (
+            <button key={o} type="button" className={cls} dir={optDir} disabled={status !== "idle"} onClick={() => onPick(o)}>
+              <span className="lg-option-num">{i + 1}</span>
+              <span>{o}</span>
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
 }
 
 export default function Lesson() {
-  const { index } = useParams();
-  const lessonIndex = Number(index ?? 0);
+  const { courseId: rawCourseId = "", key = "" } = useParams();
+  const courseId = Number(rawCourseId);
   const navigate = useNavigate();
   const { state, recordLesson } = useProgress();
   const language = state.language;
 
-  const [phase, setPhase] = useState<Phase>("loading");
-  const [question, setQuestion] = useState<ExerciseQuestion | null>(null);
-  const [selected, setSelected] = useState<string | null>(null);
-  const [result, setResult] = useState<CheckAnswerResponse | null>(null);
-  const [hearts, setHearts] = useState(MAX_HEARTS);
-  const [solved, setSolved] = useState(0);
-  const [answered, setAnswered] = useState(0);
-  const [mistakes, setMistakes] = useState(0);
-  const [combo, setCombo] = useState(0);
+  const [lesson, setLesson] = useState<LessonData | null>(null);
   const [error, setError] = useState("");
-  const [shake, setShake] = useState(false);
-
-  const seen = useRef(new Set<string>());
-  const freshCount = useRef(0);
-  const retryQueue = useRef<ExerciseQuestion[]>([]); // questions ratées, reposées plus tard
-  const prefetch = useRef<Promise<ExerciseQuestion> | null>(null);
+  const [queue, setQueue] = useState<PracticeQuestion[]>([]);
+  const [index, setIndex] = useState(0);
+  const [hearts, setHearts] = useState(MAX_HEARTS);
+  const [mistakes, setMistakes] = useState(0);
+  const [answered, setAnswered] = useState(0);
+  const [correct, setCorrect] = useState(0);
+  const [status, setStatus] = useState<Status>("idle");
+  const [feedback, setFeedback] = useState({ title: "", detail: "" });
+  const [sel, setSel] = useState<string | null>(null);
+  const [finished, setFinished] = useState(false);
+  const requeued = useRef(new Set<PracticeQuestion>());
   const recorded = useRef(false);
 
-  const loadNext = useCallback(async () => {
-    if (!language) return;
-    setSelected(null);
-    setResult(null);
-    try {
-      let next: ExerciseQuestion | undefined;
-      if (freshCount.current < QUESTIONS_PER_LESSON) {
-        next = await (prefetch.current ?? fetchFresh(language, seen.current));
-        prefetch.current = null;
-        freshCount.current += 1;
-      } else {
-        next = retryQueue.current.shift();
-      }
-      if (!next) return;
-      seen.current.add(next.question_id);
-      setQuestion(next);
-      setPhase("answering");
-      // Pré-charge la question suivante pendant que l'élève réfléchit.
-      if (freshCount.current < QUESTIONS_PER_LESSON) prefetch.current = fetchFresh(language, seen.current);
-    } catch (e) {
-      setError(e instanceof ApiError ? e.message : "Impossible de charger l'exercice.");
-      setPhase("error");
-    }
-  }, [language]);
-
-  // Garde : en mode StrictMode (dev), React exécute les effets deux fois.
-  const started = useRef(false);
   useEffect(() => {
-    if (started.current) return;
-    started.current = true;
-    loadNext();
-  }, [loadNext]);
+    if (!courseId || !key) return;
+    fetchLesson(courseId, key)
+      .then((d) => {
+        // Une clé de leçon (étude) ouverte ici par erreur : on renvoie vers la bonne page.
+        if (d.mode === "study") {
+          navigate(`/etude/${courseId}/${key}`, { replace: true });
+          return;
+        }
+        setLesson(d);
+        setQueue(d.questions ?? []);
+      })
+      .catch((e) => setError(errorMessage(e)));
+  }, [courseId, key, navigate]);
 
-  const onCheck = useCallback(async () => {
-    if (!question || !selected || phase !== "answering") return;
-    setPhase("loading");
-    try {
-      const res = await checkAnswer({ question_id: question.question_id, selected_id: selected });
-      setResult(res);
-      setAnswered((n) => n + 1);
-      if (res.correct) {
-        setSolved((n) => n + 1);
-        setCombo((c) => c + 1);
-      } else {
-        setHearts((h) => h - 1);
-        setMistakes((m) => m + 1);
-        setCombo(0);
-        retryQueue.current.push(question);
-        setShake(true);
-        setTimeout(() => setShake(false), 400);
-      }
-      setPhase("feedback");
-    } catch {
-      setError("La vérification a échoué. Réessaie.");
-      setPhase("answering");
+  const q: PracticeQuestion | undefined = queue[index];
+
+  const check = useCallback(() => {
+    if (!q || sel === null) return;
+    const ok = norm(sel) === norm(q.answer);
+    const detail = q.direction === "t2p" ? `${q.text} = ${q.answer}` : `${q.answer} = ${q.text}`;
+    setAnswered((n) => n + 1);
+    if (ok) {
+      setCorrect((n) => n + 1);
+      sounds.good();
+      setFeedback({ title: PRAISE[Math.floor(Math.random() * PRAISE.length)], detail });
+      setStatus("correct");
+      return;
     }
-  }, [question, selected, phase]);
+    setMistakes((n) => n + 1);
+    setHearts((h) => Math.max(0, h - 1));
+    sounds.bad();
+    if (!requeued.current.has(q)) {
+      requeued.current.add(q);
+      setQueue((xs) => [...xs, q]);
+    }
+    setFeedback({ title: "Bonne réponse :", detail });
+    setStatus("wrong");
+  }, [q, sel]);
 
-  const finished = solved >= QUESTIONS_PER_LESSON || hearts <= 0;
+  /** « Je ne sais pas » : on montre la réponse, sans perdre de cœur. */
+  const skip = useCallback(() => {
+    if (!q) return;
+    setAnswered((n) => n + 1);
+    setMistakes((n) => n + 1);
+    sounds.bad();
+    if (!requeued.current.has(q)) {
+      requeued.current.add(q);
+      setQueue((xs) => [...xs, q]);
+    }
+    setFeedback({
+      title: "La réponse était :",
+      detail: q.direction === "t2p" ? `${q.text} = ${q.answer}` : `${q.answer} = ${q.text}`,
+    });
+    setStatus("wrong");
+  }, [q]);
 
-  const onContinue = useCallback(() => {
-    if (finished) setPhase("finished");
-    else loadNext();
-  }, [finished, loadNext]);
+  const next = useCallback(() => {
+    setSel(null);
+    setStatus("idle");
+    if (hearts <= 0 || index + 1 >= queue.length) setFinished(true);
+    else setIndex((i) => i + 1);
+  }, [hearts, index, queue.length]);
 
-  // Enregistre le résultat une seule fois.
+  // Clavier : 1-4 pour choisir, Entrée pour vérifier / continuer.
+  const keyHandler = useRef<(e: KeyboardEvent) => void>(() => {});
+  keyHandler.current = (e: KeyboardEvent) => {
+    if (finished || !q) return;
+    if (e.key === "Enter") {
+      e.preventDefault();
+      if (status !== "idle") next();
+      else if (sel !== null) check();
+    } else if (status === "idle" && /^[1-9]$/.test(e.key)) {
+      const o = q.options[Number(e.key) - 1];
+      if (o) {
+        sounds.tap();
+        setSel(o);
+      }
+    }
+  };
   useEffect(() => {
-    if (phase !== "finished" || recorded.current || !language) return;
+    const fn = (e: KeyboardEvent) => keyHandler.current(e);
+    window.addEventListener("keydown", fn);
+    return () => window.removeEventListener("keydown", fn);
+  }, []);
+
+  const passed = hearts > 0;
+  const stars = mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1;
+  const xpEarned = passed ? XP_PER_LESSON + (mistakes === 0 ? PERFECT_BONUS : 0) : 0;
+
+  useEffect(() => {
+    if (!finished || recorded.current || !language) return;
     recorded.current = true;
-    const passed = hearts > 0;
-    const xpEarned = solved * XP_PER_CORRECT + (passed && mistakes === 0 ? PERFECT_BONUS : 0);
-    recordLesson({ language, xpEarned, answered, correct: solved, passed, lessonIndex });
-  }, [phase, hearts, solved, mistakes, answered, language, lessonIndex, recordLesson]);
-
-  // Raccourcis clavier : 1-4 pour choisir, Entrée pour vérifier / continuer.
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (phase === "answering" && question) {
-        const n = Number(e.key);
-        if (n >= 1 && n <= question.options.length) setSelected(question.options[n - 1].id);
-        if (e.key === "Enter") onCheck();
-      } else if (phase === "feedback" && e.key === "Enter") {
-        onContinue();
-      }
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [phase, question, onCheck, onContinue]);
+    if (passed) sounds.finish();
+    else sounds.fail();
+    recordLesson({ language, xpEarned, answered, correct, passed, courseId, lessonKey: key, stars });
+  }, [finished, passed, language, xpEarned, answered, correct, courseId, key, stars, recordLesson]);
 
   if (!language) return <Navigate to="/" replace />;
-  const lang = getLanguage(language);
 
-  // ---------- Écran de fin ----------
-  if (phase === "finished") {
-    const passed = hearts > 0;
-    const accuracy = answered ? Math.round((solved / answered) * 100) : 0;
-    const xpEarned = solved * XP_PER_CORRECT + (passed && mistakes === 0 ? PERFECT_BONUS : 0);
+  if (error) {
     return (
-      <div className={`result ${passed ? "" : "fail"}`}>
-        <Emblem size={110} color={passed ? "var(--gold)" : "var(--red)"} />
-        <h1>{passed ? (mistakes === 0 ? "Leçon parfaite !" : "Leçon terminée !") : "Plus de cœurs…"}</h1>
-        <p>{passed ? `Tu progresses en ${lang.name}. Continue comme ça !` : "Pas grave, chaque erreur t'apprend quelque chose. Réessaie !"}</p>
-        <div className="result-stats">
-          <div className="rstat gold"><div className="lbl">XP gagnés</div><div className="val"><Bolt /> {xpEarned}</div></div>
-          <div className="rstat green"><div className="lbl">Précision</div><div className="val"><Target /> {accuracy}%</div></div>
-          <div className="rstat red"><div className="lbl">Cœurs</div><div className="val"><Heart /> {Math.max(hearts, 0)}</div></div>
+      <div className="lg-lesson lg-center">
+        <Fenno size={110} mood="sad" />
+        <p className="lg-alert" role="alert">{error}</p>
+        <button type="button" className="lg-btn primary" onClick={() => navigate("/apprendre")}>
+          Retour au parcours
+        </button>
+      </div>
+    );
+  }
+
+  if (!lesson || !q) {
+    return (
+      <div className="lg-lesson lg-center lg-loading" aria-label="Chargement">
+        <Fenno size={110} />
+        <span>Préparation de la pratique…</span>
+      </div>
+    );
+  }
+
+  if (finished) {
+    const accuracy = answered ? Math.round((correct / answered) * 100) : 100;
+    return (
+      <div className="lg-lesson lg-result">
+        {passed && (
+          <div className="lg-result-stars" aria-label={`${stars} étoile${stars > 1 ? "s" : ""} sur 3`}>
+            {[0, 1, 2].map((i) => (
+              <span key={i} className={`${i < stars ? "on" : ""} ${i === 1 ? "big" : ""}`}>
+                <IconStar size={i === 1 ? 64 : 48} />
+              </span>
+            ))}
+          </div>
+        )}
+        <Fenno size={140} mood={passed ? "cheer" : "sad"} />
+        <h1>{passed ? (lesson.kind === "review" ? "Unité révisée !" : "Pratique réussie !") : "Plus de cœurs…"}</h1>
+        {!passed && <p className="lg-muted">Pas grave : relis la leçon, puis recommence.</p>}
+        <div className="lg-result-stats">
+          <div className="lg-stat gold">
+            <span>Total XP</span>
+            <b>+{xpEarned}</b>
+          </div>
+          <div className="lg-stat green">
+            <span>Précision</span>
+            <b>{accuracy} %</b>
+          </div>
         </div>
-        <div className="result-actions">
-          <button className="btn block" onClick={() => navigate("/apprendre")}>Continuer</button>
+        <div className="lg-result-actions">
           {!passed && (
-            <button className="btn ghost block" onClick={() => navigate(0)}>Réessayer</button>
+            <button type="button" className="lg-btn" onClick={() => navigate(0)}>
+              Réessayer
+            </button>
           )}
+          <button type="button" className="lg-btn primary" onClick={() => navigate("/apprendre")} autoFocus>
+            Continuer
+          </button>
         </div>
       </div>
     );
   }
 
-  const progressPct = (solved / QUESTIONS_PER_LESSON) * 100;
-  const isFeedback = phase === "feedback" && result;
-  const optionDir = lang.dir;
+  const progress = Math.round((index / queue.length) * 100);
 
   return (
-    <div className="lesson">
-      <div className="flag-stripe" />
-      <div className="lesson-top">
-        <button className="icon-btn" onClick={() => navigate("/apprendre")} aria-label="Quitter la leçon">
-          <Cross size={26} />
+    <div className="lg-lesson">
+      <header className="lg-lesson-top">
+        <button type="button" className="lg-icon-btn" onClick={() => navigate("/apprendre")} aria-label="Quitter la pratique">
+          <IconClose />
         </button>
-        <div className="progress" role="progressbar" aria-valuenow={solved} aria-valuemin={0} aria-valuemax={QUESTIONS_PER_LESSON}>
-          <div style={{ width: `${Math.max(progressPct, 3)}%` }} />
+        <div className="lg-bar primary" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
+          <div style={{ width: `${progress}%` }} />
         </div>
-        <span className="stat hearts" aria-label={`${hearts} cœurs restants`}><Heart size={26} /> {hearts}</span>
+        <span className="lg-hearts" aria-label={`${hearts} cœurs`}>
+          <IconHeart /> {hearts}
+        </span>
+      </header>
+
+      <div className="lg-lesson-body" key={index}>
+        <Question
+          q={q}
+          lesson={lesson}
+          sel={sel}
+          status={status}
+          onPick={(o) => {
+            sounds.tap();
+            setSel(o);
+          }}
+        />
       </div>
 
-      <main className="lesson-body">
-        {phase === "error" ? (
-          <div className="center" style={{ textAlign: "center", gap: 16 }}>
-            <div className="notice error">{error}</div>
-            <button className="btn" onClick={() => { setPhase("loading"); loadNext(); }}>Réessayer</button>
+      {status === "idle" ? (
+        <footer className="lg-lesson-foot">
+          <button type="button" className="lg-btn" onClick={skip}>
+            Je ne sais pas
+          </button>
+          <button type="button" className="lg-btn primary" disabled={sel === null} onClick={check}>
+            Vérifier
+          </button>
+        </footer>
+      ) : (
+        <footer className={`lg-feedback ${status}`} role="status">
+          <div>
+            <b>{feedback.title}</b>
+            <span>{feedback.detail}</span>
           </div>
-        ) : !question ? (
-          <div className="center"><div className="spinner" aria-label="Chargement" /></div>
-        ) : (
-          <>
-            {combo >= 3 && <div className="combo">🔥 {combo} BONNES RÉPONSES D'AFFILÉE</div>}
-            <h2>Comment dit-on cela en {lang.name} ?</h2>
-
-            <div className="prompt-row">
-              <div className="prompt-avatar"><Emblem size={44} /></div>
-              <div className="prompt-bubble">
-                <div className="ar" dir="rtl" lang="ar">{question.prompt}</div>
-                <div className="prompt-meta">
-                  {question.level && <span className="tag">{LEVEL_LABEL[question.level] ?? question.level}</span>}
-                  {question.category && <span className="tag gold">{question.category}</span>}
-                </div>
-              </div>
-            </div>
-
-            <div className={`options ${shake ? "shake" : ""}`} role="radiogroup" aria-label="Réponses possibles">
-              {question.options.map((opt, i) => {
-                let cls = "";
-                if (isFeedback) {
-                  if (opt.id === result.correct_answer.id || opt.text === result.correct_answer.text) cls = "correct";
-                  else if (opt.id === selected) cls = "wrong";
-                } else if (opt.id === selected) cls = "selected";
-                return (
-                  <button
-                    key={opt.id}
-                    role="radio"
-                    aria-checked={opt.id === selected}
-                    className={`option ${cls}`}
-                    disabled={phase !== "answering"}
-                    onClick={() => setSelected(opt.id)}
-                  >
-                    <span className="key">{i + 1}</span>
-                    <span className={`text ${optionDir === "rtl" ? "ar" : ""}`} dir={optionDir}>{opt.text}</span>
-                  </button>
-                );
-              })}
-            </div>
-          </>
-        )}
-      </main>
-
-      <footer className={`lesson-foot ${isFeedback ? (result.correct ? "ok" : "ko") : ""}`}>
-        <div className="foot-inner">
-          {isFeedback ? (
-            <>
-              <div className="feedback" aria-live="polite">
-                <span className="badge" style={{ color: result.correct ? "var(--green)" : "var(--red)" }}>
-                  {result.correct ? <Check size={34} /> : <Cross size={30} />}
-                </span>
-                <div>
-                  <h3>{result.correct ? PRAISE[answered % PRAISE.length] : "Bonne réponse :"}</h3>
-                  {!result.correct && (
-                    <p className={optionDir === "rtl" ? "ar" : ""} dir={optionDir} style={{ fontSize: 17 }}>
-                      {result.correct_answer.text}
-                    </p>
-                  )}
-                  {result.translations.french && <p>Français : {result.translations.french}</p>}
-                </div>
-              </div>
-              <button className={`btn ${result.correct ? "" : "red"}`} onClick={onContinue} autoFocus>
-                Continuer
-              </button>
-            </>
-          ) : (
-            <>
-              <button className="btn ghost" onClick={() => { if (question) { retryQueue.current.push(question); loadNext(); } }} disabled={phase !== "answering" || freshCount.current >= QUESTIONS_PER_LESSON}>
-                Passer
-              </button>
-              <button className="btn" onClick={onCheck} disabled={!selected || phase !== "answering"}>
-                Vérifier
-              </button>
-            </>
-          )}
-        </div>
-      </footer>
+          <button type="button" className={`lg-btn ${status === "correct" ? "primary" : "danger"}`} onClick={next} autoFocus>
+            Continuer
+          </button>
+        </footer>
+      )}
     </div>
   );
 }
