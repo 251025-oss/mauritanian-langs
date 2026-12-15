@@ -1,6 +1,6 @@
 ﻿code;lecon_code;etape;ordre;type_contenu;dialogue_num;locuteur;texte_pulaar;prononciation_arabe;texte_arabe;origine_arabe;statut_validation;id_v5;source_file;source_ref
 FUC-001;FUC-L01-01;1;1;expression;;;Jam ñalli;جام نيالّي;طاب نهاركم;document ENS;source_ENS_a_relire;ENS-FUC-01-01;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
-FUC-002;FUC-L01-01;1;2;expression;;;Jam waali;جام ووالِ;طاب مساؤكم;document ENS;source_ENS_a_relire;ENS-FUC-01-02;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
+FUC-002;FUC-L01-01;1;2;expression;;;Jam waali;جام ووالِ;طاب صباحكم / صباح الخير;document ENS;corrige_fuuta_tooro;ENS-FUC-01-02;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
 FUC-003;FUC-L01-01;1;3;expression;;;No mbaddaa?;نو مباذّا؟;كيف حالك؟;document ENS;source_ENS_a_relire;ENS-FUC-01-03;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
 FUC-004;FUC-L01-01;1;4;expression;;;Jam tan;جام تان;بخير فقط;document ENS;source_ENS_a_relire;ENS-FUC-01-04;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
 FUC-005;FUC-L01-01;1;5;expression;;;Tana alaa?;تانا ألا؟;لا بأس؟;document ENS;source_ENS_a_relire;ENS-FUC-01-05;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
@@ -9,7 +9,7 @@ FUC-007;FUC-L01-01;1;7;mot;;;Mbebe;مبيبي;تفضل / عفواً;document ENS
 FUC-008;FUC-L01-01;1;8;expression;;;Bismilla;بسم الله;ابدأ / تفضل;document ENS;source_ENS_a_relire;ENS-FUC-01-08;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
 FUC-009;FUC-L01-01;2;1;phrase;;;Bismilla, ñaamde.;;بسم الله، كُل;document ENS;source_ENS_a_relire;PHR-FUC-00011;جمل_بسيطة_من_بولار.docx;phrase 11
 FUC-010;FUC-L01-01;2;2;phrase;;;Jam ñalli Baaba.;;طاب نهارك يا أبي;document ENS;source_ENS_a_relire;PHR-FUC-00001;جمل_بسيطة_من_بولار.docx;phrase 1
-FUC-011;FUC-L01-01;2;3;phrase;;;Jam waali Neene.;;طاب مساؤك يا أمي;document ENS;source_ENS_a_relire;PHR-FUC-00002;جمل_بسيطة_من_بولار.docx;phrase 2
+FUC-011;FUC-L01-01;2;3;phrase;;;Jam waali Neene.;;طاب صباحك يا أمي;document ENS;corrige_fuuta_tooro;PHR-FUC-00002;جمل_بسيطة_من_بولار.docx;phrase 2
 FUC-012;FUC-L01-01;2;4;phrase;;;A jaraama sanne.;;شكراً لك كثيراً;document ENS;source_ENS_a_relire;PHR-FUC-00023;جمل_بسيطة_من_بولار.docx;phrase 23
 FUC-013;FUC-L01-01;2;5;phrase;;;No mbaddaa mawnam?;;كيف حالك يا أخي الأكبر؟;document ENS;source_ENS_a_relire;PHR-FUC-00003;جمل_بسيطة_من_بولار.docx;phrase 3
 FUC-014;FUC-L01-01;2;6;phrase;;;No mbaddaa jooni?;;كيف حالك الآن؟;document ENS;source_ENS_a_relire;PHR-FUC-00022;جمل_بسيطة_من_بولار.docx;phrase 22
@@ -64,13 +64,13 @@ FUC-062;FUC-L01-05;1;5;verbe;;;Andi;;يعرف / أعرف;corpus (non vérifié);
 FUC-063;FUC-L01-05;1;6;verbe;;;Wallu;;يعين / أعِن;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-01-24;extrait_de_v3_pulaar;vocabulaire_Salutations et présentations
 FUC-064;FUC-L01-05;1;7;verbe;;;Iwi;;أتى من / من أصل;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-01-25;extrait_de_v3_pulaar;vocabulaire_Salutations et présentations
 FUC-065;FUC-L01-05;1;8;verbe;;;Ngennditoy;;نلتقي;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-01-26;extrait_de_v3_pulaar;vocabulaire_Salutations et présentations
-FUC-066;FUC-L01-05;3;1;replique_dialogue;1;A;Jamma á njool!;جَمَّا آ نْجُولْ!;السلام عليكم (تحية الوقت)!;document ENS;source_ENS_a_relire;PHR-FUC-00201;محادثات_بولار.docx;dialogue 1, réplique 1
-FUC-067;FUC-L01-05;3;2;replique_dialogue;1;B;Jamma á njool, mbe nani?;جَمَّا آ نْجُولْ، مْبِي نَانِي؟;وعليكم السلام، كيف حالك؟;document ENS;source_ENS_a_relire;PHR-FUC-00202;محادثات_بولار.docx;dialogue 1, réplique 2
-FUC-068;FUC-L01-05;3;3;replique_dialogue;1;A;Mbe yetto-daa?;مْبِي يِتُّو-دَا؟;ما اسم عائلتك (كنتيتك)؟;document ENS;source_ENS_a_relire;PHR-FUC-00203;محادثات_بولار.docx;dialogue 1, réplique 3
+FUC-066;FUC-L01-05;3;1;replique_dialogue;1;A;Jam waali!;جَمْ وَالِي!;السلام عليكم (تحية الصباح)!;document ENS;corrige_fuuta_tooro;PHR-FUC-00201;محادثات_بولار.docx;dialogue 1, réplique 1
+FUC-067;FUC-L01-05;3;2;replique_dialogue;1;B;Jam waali, no mbaddaa?;جَمْ وَالِي، نُو مْبَذَّا؟;وعليكم السلام، كيف حالك؟;document ENS;corrige_fuuta_tooro;PHR-FUC-00202;محادثات_بولار.docx;dialogue 1, réplique 2
+FUC-068;FUC-L01-05;3;3;replique_dialogue;1;A;Hol yettoode maa?;هُولْ يِتُّودِي مَا؟;ما اسم عائلتك (كنتيتك)؟;document ENS;corrige_fuuta_tooro;PHR-FUC-00203;محادثات_بولار.docx;dialogue 1, réplique 3
 FUC-069;FUC-L01-05;3;4;replique_dialogue;1;B;Yetto-de am ko [Ba].;يِتُّو-دِي أَمْ كُو [بَا].;كنيتي هي [با].;document ENS;source_ENS_a_relire;PHR-FUC-00204;محادثات_بولار.docx;dialogue 1, réplique 4
 FUC-070;FUC-L01-05;3;5;replique_dialogue;2;A;Ada selli?;أَدَا سِيـلِّي؟;هل أنت بصحة جيدة؟;document ENS;source_ENS_a_relire;PHR-FUC-00205;محادثات_بولار.docx;dialogue 2, réplique 5
-FUC-071;FUC-L01-05;3;6;replique_dialogue;2;B;Mbe selli, alhamdullilah.;مْبِي سِيـلِّي، الحَمْدُلِلَّه.;أنا بخير، الحمد لله.;document ENS;source_ENS_a_relire;PHR-FUC-00206;محادثات_بولار.docx;dialogue 2, réplique 6
-FUC-072;FUC-L01-05;3;7;replique_dialogue;9;A;Mbe yaha, mbo nani.;مْبِي يَاهَا، مْبُو نَانِي.;أنا ذاهب، إلى اللقاء.;document ENS;source_ENS_a_relire;PHR-FUC-00219;محادثات_بولار.docx;dialogue 9, réplique 19
+FUC-071;FUC-L01-05;3;6;replique_dialogue;2;B;Miɗo selli, yettoore Alla.;مِذُو سِلِّي، يِتُّورِي أَلَّا.;أنا بخير، الحمد لله.;document ENS;corrige_fuuta_tooro;PHR-FUC-00206;محادثات_بولار.docx;dialogue 2, réplique 6
+FUC-072;FUC-L01-05;3;7;replique_dialogue;9;A;Miɗo yaha, haa yeeso.;مِذُو يَاهَا، هَا يِيسُو.;أنا ذاهب، إلى اللقاء.;document ENS;corrige_fuuta_tooro;PHR-FUC-00219;محادثات_بولار.docx;dialogue 9, réplique 19
 FUC-073;FUC-L01-05;3;8;replique_dialogue;9;B;Allah wallu-ma.;اللَّه وَالُّو-مَا.;أعانك الله.;document ENS;source_ENS_a_relire;PHR-FUC-00220;محادثات_بولار.docx;dialogue 9, réplique 20
 FUC-074;FUC-L02-01;1;1;mot;;;Go'o;غوؤو;1 (واحد);document ENS;source_ENS_a_relire;ENS-FUC-02-01;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_2
 FUC-075;FUC-L02-01;1;2;mot;;;Ɗiɗi;ذيـذي;2 (اثنان);document ENS;source_ENS_a_relire;ENS-FUC-02-02;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_2
@@ -122,7 +122,7 @@ FUC-120;FUC-L02-03;2;12;phrase;;;Mi yi'i gorko wootere.;;رأيت رجلاً م�
 FUC-121;FUC-L02-03;2;13;phrase;;;Seedage tan mi yidi.;;أريد قليلاً فقط;document ENS;source_ENS_a_relire;PHR-FUC-00030;جمل_بسيطة_من_بولار.docx;phrase 30
 FUC-122;FUC-L02-03;2;14;phrase;;;Mi yidi ñaamde seedage.;;أريد الأكل قليلاً;document ENS;source_ENS_a_relire;PHR-FUC-00037;جمل_بسيطة_من_بولار.docx;phrase 37
 FUC-123;FUC-L02-03;3;1;replique_dialogue;6;A;Addu go'o e ɗiɗi.;أَدُّو غُؤُو إِي ضِضِي.;أحضر واحداً واثنين.;document ENS;source_ENS_a_relire;PHR-FUC-00213;محادثات_بولار.docx;dialogue 6, réplique 13
-FUC-124;FUC-L02-03;3;2;replique_dialogue;6;B;Am tati, ɗum heewi.;أَمْ تَتِي، ضُومْ هِيـوِي.;خذ ثلاثة، هذا كثير.;document ENS;source_ENS_a_relire;PHR-FUC-00214;محادثات_بولار.docx;dialogue 6, réplique 14
+FUC-124;FUC-L02-03;3;2;replique_dialogue;6;B;Naam tati, ɗum heewi.;نَامْ تَتِي، ضُومْ هِيـوِي.;خذ ثلاثة، هذا كثير.;document ENS;corrige_fuuta_tooro;PHR-FUC-00214;محادثات_بولار.docx;dialogue 6, réplique 14
 FUC-125;FUC-L03-01;1;1;verbe;;;Arde;أردي;المجيء;document ENS;source_ENS_a_relire;ENS-FUC-03-01;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
 FUC-126;FUC-L03-01;1;2;verbe;;;Yahde;يهدو;الذهاب;document ENS;source_ENS_a_relire;ENS-FUC-03-02;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
 FUC-127;FUC-L03-01;1;3;verbe;;;Ñaamde;نيامدو;الأكل;document ENS;source_ENS_a_relire;ENS-FUC-03-03;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
@@ -134,7 +134,7 @@ FUC-132;FUC-L03-01;1;8;verbe;;;Yidde;يـيذّي;الحب / الإرادة;docu
 FUC-133;FUC-L03-01;2;1;phrase;;;Yi'de ɗuum.;;رؤية ذلك;document ENS;source_ENS_a_relire;PHR-FUC-00060;جمل_بسيطة_من_بولار.docx;phrase 60
 FUC-134;FUC-L03-01;2;2;phrase;;;Ummade, yahde!;;انهض، اذهب!;document ENS;source_ENS_a_relire;PHR-FUC-00061;جمل_بسيطة_من_بولار.docx;phrase 61
 FUC-135;FUC-L03-01;2;3;phrase;;;Jawde, yahde!;;أسرع، اذهب!;document ENS;source_ENS_a_relire;PHR-FUC-00071;جمل_بسيطة_من_بولار.docx;phrase 71
-FUC-136;FUC-L03-01;2;4;phrase;;;Addude mbehe.;;أحضر ماءً;document ENS;source_ENS_a_relire;PHR-FUC-00074;جمل_بسيطة_من_بولار.docx;phrase 74
+FUC-136;FUC-L03-01;2;4;phrase;;;Addude ndiyam.;;أحضر ماءً;document ENS;corrige_fuuta_tooro;PHR-FUC-00074;جمل_بسيطة_من_بولار.docx;phrase 74
 FUC-137;FUC-L03-02;1;1;verbe;;;Waawde;واوذي;الاستطاعة;document ENS;source_ENS_a_relire;ENS-FUC-03-09;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
 FUC-138;FUC-L03-02;1;2;verbe;;;Nande;ناندي;السمع;document ENS;source_ENS_a_relire;ENS-FUC-03-10;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
 FUC-139;FUC-L03-02;1;3;verbe;;;Yi'de;يـيـذي;الرؤية;document ENS;source_ENS_a_relire;ENS-FUC-03-11;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
@@ -165,7 +165,7 @@ FUC-163;FUC-L03-04;1;4;verbe;;;Rokkude;روكّوذي;الإعطاء;document EN
 FUC-164;FUC-L03-04;1;5;verbe;;;Torade;توراذي;الطلب;document ENS;source_ENS_a_relire;ENS-FUC-03-29;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
 FUC-165;FUC-L03-04;1;6;verbe;;;Hulde;هولدي;الخوف;document ENS;source_ENS_a_relire;ENS-FUC-03-30;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
 FUC-166;FUC-L03-04;1;7;verbe;;;Yidi;;يريد / أريد;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-03-24;extrait_de_v3_pulaar;vocabulaire_Verbes de mouvement et de sens
-FUC-167;FUC-L03-04;1;8;mot;;;Mbehe;;ماء;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-03-25;extrait_de_v3_pulaar;vocabulaire_Verbes de mouvement et de sens
+FUC-167;FUC-L03-04;1;8;mot;;;Ndiyam;نْدِيَمْ;ماء;corpus (non vérifié);corrige_fuuta_tooro;VOC-FUC-03-25;extrait_de_v3_pulaar;vocabulaire_Verbes de mouvement et de sens
 FUC-168;FUC-L03-04;2;1;phrase;;;Arde ɗoo jooni.;;تعال هنا الآن;document ENS;source_ENS_a_relire;PHR-FUC-00051;جمل_بسيطة_من_بولار.docx;phrase 51
 FUC-169;FUC-L03-04;2;2;phrase;;;Yahde to galle.;;اذهب إلى البيت;document ENS;source_ENS_a_relire;PHR-FUC-00052;جمل_بسيطة_من_بولار.docx;phrase 52
 FUC-170;FUC-L03-04;2;3;phrase;;;Mi yidi janngude.;;أريد الدراسة;document ENS;source_ENS_a_relire;PHR-FUC-00057;جمل_بسيطة_من_بولار.docx;phrase 57
@@ -177,15 +177,15 @@ FUC-175;FUC-L03-04;2;8;phrase;;;Mi hulde alaa.;;أنا لا أخاف;document EN
 FUC-176;FUC-L03-04;2;9;phrase;;;Joodade e jullere.;;اجلس على الكرسي;document ENS;source_ENS_a_relire;PHR-FUC-00054;جمل_بسيطة_من_بولار.docx;phrase 54
 FUC-177;FUC-L03-04;2;10;phrase;;;Darade yeeso am.;;قف أمامي;document ENS;source_ENS_a_relire;PHR-FUC-00055;جمل_بسيطة_من_بولار.docx;phrase 55
 FUC-178;FUC-L03-04;2;11;phrase;;;Nanngude deftere maa.;;أمسك كتابك;document ENS;source_ENS_a_relire;PHR-FUC-00063;جمل_بسيطة_من_بولار.docx;phrase 63
-FUC-179;FUC-L03-04;2;12;phrase;;;Mi yidi yarde mbehe.;;أريد شرب الماء;document ENS;source_ENS_a_relire;PHR-FUC-00053;جمل_بسيطة_من_بولار.docx;phrase 53
+FUC-179;FUC-L03-04;2;12;phrase;;;Mi yidi yarde ndiyam.;;أريد شرب الماء;document ENS;corrige_fuuta_tooro;PHR-FUC-00053;جمل_بسيطة_من_بولار.docx;phrase 53
 FUC-180;FUC-L03-04;2;13;phrase;;;Mi andi gorko oo.;;أعرف هذا الرجل;document ENS;source_ENS_a_relire;PHR-FUC-00056;جمل_بسيطة_من_بولار.docx;phrase 56
 FUC-181;FUC-L03-04;2;14;phrase;;;Mi winndude innde am.;;أنا أكتب اسمي;document ENS;source_ENS_a_relire;PHR-FUC-00065;جمل_بسيطة_من_بولار.docx;phrase 65
-FUC-182;FUC-L03-04;3;1;replique_dialogue;4;A;Mbe nji-mi nyaamde.;مْبِي نْجِي-مِي نْيَامْدِي.;أريد أن آكل.;document ENS;source_ENS_a_relire;PHR-FUC-00209;محادثات_بولار.docx;dialogue 4, réplique 9
-FUC-183;FUC-L03-04;3;2;replique_dialogue;4;B;Ar nyaamen!;أَرْ نْيَامِيـنْ!;تعال لنأكل!;document ENS;source_ENS_a_relire;PHR-FUC-00210;محادثات_بولار.docx;dialogue 4, réplique 10
-FUC-184;FUC-L03-04;3;3;replique_dialogue;5;A;Wallam, jaay-am.;وَالَّامْ، جَايْ-أَمْ.;ساعدني يا أخي.;document ENS;source_ENS_a_relire;PHR-FUC-00211;محادثات_بولار.docx;dialogue 5, réplique 11
-FUC-185;FUC-L03-04;3;4;replique_dialogue;5;B;Ko woni? mi waali-ma.;كُو وُونِي؟ مِي وَالِي-مَا.;ماذا هناك؟ سأساعدك.;document ENS;source_ENS_a_relire;PHR-FUC-00212;محادثات_بولار.docx;dialogue 5, réplique 12
+FUC-182;FUC-L03-04;3;1;replique_dialogue;4;A;Miɗo yiɗi ñaamde.;مِذُو يِذِي نْيَامْدِي.;أريد أن آكل.;document ENS;corrige_fuuta_tooro;PHR-FUC-00209;محادثات_بولار.docx;dialogue 4, réplique 9
+FUC-183;FUC-L03-04;3;2;replique_dialogue;4;B;Ar ñaamen!;أَرْ نْيَامِيـنْ!;تعال لنأكل!;document ENS;corrige_fuuta_tooro;PHR-FUC-00210;محادثات_بولار.docx;dialogue 4, réplique 10
+FUC-184;FUC-L03-04;3;3;replique_dialogue;5;A;Wallam, mawnam.;وَالَّامْ، مَوْنَمْ.;ساعدني يا أخي.;document ENS;corrige_fuuta_tooro;PHR-FUC-00211;محادثات_بولار.docx;dialogue 5, réplique 11
+FUC-185;FUC-L03-04;3;4;replique_dialogue;5;B;Ko woni? Mi wallat-ma.;كُو وُونِي؟ مِي وَالَّتْ-مَا.;ماذا هناك؟ سأساعدك.;document ENS;corrige_fuuta_tooro;PHR-FUC-00212;محادثات_بولار.docx;dialogue 5, réplique 12
 FUC-186;FUC-L03-04;3;5;replique_dialogue;7;A;Imma, yaaw!;إِيـمَّا، يَاوْ!;اِنهض، أسرع!;document ENS;source_ENS_a_relire;PHR-FUC-00215;محادثات_بولار.docx;dialogue 7, réplique 15
-FUC-187;FUC-L03-04;3;6;replique_dialogue;7;B;Mi ummi-ma jooni.;مِي أُومِّي-مَا جُونِي.;لقد نهضتُ الآن.;document ENS;source_ENS_a_relire;PHR-FUC-00216;محادثات_بولار.docx;dialogue 7, réplique 16
+FUC-187;FUC-L03-04;3;6;replique_dialogue;7;B;Mi ummiima jooni.;مِي أُومِّيمَا جُونِي.;لقد نهضتُ الآن.;document ENS;corrige_fuuta_tooro;PHR-FUC-00216;محادثات_بولار.docx;dialogue 7, réplique 16
 FUC-188;FUC-L03-04;3;7;replique_dialogue;8;A;Hol mo nji-daa?;هُولْ مُو نْجِي-دَا؟;مَن رأيت؟;document ENS;source_ENS_a_relire;PHR-FUC-00217;محادثات_بولار.docx;dialogue 8, réplique 17
 FUC-189;FUC-L03-04;3;8;replique_dialogue;8;B;Nji-mi ko baaba-ma.;نْجِي-مِي كُو بَابَا-مَا.;رأيتُ أباك.;document ENS;source_ENS_a_relire;PHR-FUC-00218;محادثات_بولار.docx;dialogue 8, réplique 18
 FUC-190;FUC-L04-01;1;1;mot;;;Ɗoo;ذو;هنا;document ENS;source_ENS_a_relire;ENS-FUC-04-01;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_4
@@ -254,7 +254,7 @@ FUC-252;FUC-L05-01;1;7;mot;;;Janngirdu;جانغيردو;مدرسة;document ENS;
 FUC-253;FUC-L05-01;1;8;mot;;;Klas;كلاس;قسم;document ENS;source_ENS_a_relire;ENS-FUC-05-08;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_5
 FUC-254;FUC-L05-01;2;1;phrase;;;Karambol ɗiɗi.;;قلمان;document ENS;source_ENS_a_relire;PHR-FUC-00122;جمل_بسيطة_من_بولار.docx;phrase 122
 FUC-255;FUC-L05-01;2;2;phrase;;;Janngotoo tinnitaade.;;الطالب يجتهد;document ENS;source_ENS_a_relire;PHR-FUC-00119;جمل_بسيطة_من_بولار.docx;phrase 119
-FUC-256;FUC-L05-02;1;1;mot;;;Lesson;ليسون;درس;document ENS;source_ENS_a_relire;ENS-FUC-05-09;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_5
+FUC-256;FUC-L05-02;1;1;mot;;;Jannde;جَنّْدِي;درس;document ENS;corrige_fuuta_tooro;ENS-FUC-05-09;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_5
 FUC-257;FUC-L05-02;1;2;mot;;;Eksame;إكسامي;امتحان;document ENS;source_ENS_a_relire;ENS-FUC-05-10;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_5
 FUC-258;FUC-L05-02;1;3;mot;;;Gandal;غاندال;عِلم;document ENS;source_ENS_a_relire;ENS-FUC-05-11;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_5
 FUC-259;FUC-L05-02;1;4;mot;;;Fitirdu;فيتيردو;مكنسة;document ENS;source_ENS_a_relire;ENS-FUC-05-12;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_5
@@ -294,7 +294,7 @@ FUC-292;FUC-L05-04;2;9;phrase;;;Kaaye oo no famɗi.;;هذه الورقة صغي�
 FUC-293;FUC-L05-04;2;10;phrase;;;Janngirdu am no badi.;;مدرستي قريبة;document ENS;source_ENS_a_relire;PHR-FUC-00107;جمل_بسيطة_من_بولار.docx;phrase 107
 FUC-294;FUC-L05-04;2;11;phrase;;;Deftere am no moyyi.;;كتابي جيد;document ENS;source_ENS_a_relire;PHR-FUC-00121;جمل_بسيطة_من_بولار.docx;phrase 121
 FUC-295;FUC-L05-04;2;12;phrase;;;Klas am no yaasi.;;قسمي في الخارج;document ENS;source_ENS_a_relire;PHR-FUC-00124;جمل_بسيطة_من_بولار.docx;phrase 124
-FUC-296;FUC-L05-04;2;13;phrase;;;Lesson oo no tiiɗi.;;هذا الدرس صعب;document ENS;source_ENS_a_relire;PHR-FUC-00109;جمل_بسيطة_من_بولار.docx;phrase 109
+FUC-296;FUC-L05-04;2;13;phrase;;;Jannde nde no tiiɗi.;;هذا الدرس صعب;document ENS;corrige_fuuta_tooro;PHR-FUC-00109;جمل_بسيطة_من_بولار.docx;phrase 109
 FUC-297;FUC-L05-04;2;14;phrase;;;Eksame oo no weeɓi.;;الامتحان سهل;document ENS;source_ENS_a_relire;PHR-FUC-00110;جمل_بسيطة_من_بولار.docx;phrase 110
 FUC-298;FUC-L05-04;2;15;phrase;;;Mago am no nder klas.;;محفظتي داخل القسم;document ENS;source_ENS_a_relire;PHR-FUC-00117;جمل_بسيطة_من_بولار.docx;phrase 117
 FUC-299;FUC-L05-04;3;1;replique_dialogue;12;Professeur;Addu deftere-ma.;أَدُّو دِفْتِيرِي-مَا.;أحضر كتابك/دفترك.;document ENS;source_ENS_a_relire;PHR-FUC-00225;محادثات_بولار.docx;dialogue 12, réplique 25
@@ -302,7 +302,7 @@ FUC-300;FUC-L05-04;3;2;replique_dialogue;12;Élève;Ina nder booro am.;إِنَ�
 FUC-301;FUC-L05-04;3;3;replique_dialogue;13;Professeur;Winndu e ɗee ɗereji.;وِيـنْدُو إِي ضِي ضِيرِيـجِي.;اكتب في هذه الأوراق.;document ENS;source_ENS_a_relire;PHR-FUC-00227;محادثات_بولار.docx;dialogue 13, réplique 27
 FUC-302;FUC-L05-04;3;4;replique_dialogue;13;Élève;Janngde nde ina weli.;جَانْغْدِي نْدِي إِنَا وِيـلِي.;الدرس ممتع (جميل).;document ENS;source_ENS_a_relire;PHR-FUC-00228;محادثات_بولار.docx;dialogue 13, réplique 28
 FUC-303;FUC-L05-04;3;5;replique_dialogue;15;Professeur;Ndar tablo o.;نْدَارْ تَاْبْلُو أُو.;انظر إلى السبورة.;document ENS;source_ENS_a_relire;PHR-FUC-00231;محادثات_بولار.docx;dialogue 15, réplique 31
-FUC-304;FUC-L05-04;3;6;replique_dialogue;15;Élève;Ine hoyi sanne.;إِيـنِي هُويِي سَانِّي.;إنه سهل جداً.;document ENS;source_ENS_a_relire;PHR-FUC-00232;محادثات_بولار.docx;dialogue 15, réplique 32
+FUC-304;FUC-L05-04;3;6;replique_dialogue;15;Élève;Ina weeɓi sanne.;إِنَا وِيبِي سَانِّي.;إنه سهل جداً.;document ENS;corrige_fuuta_tooro;PHR-FUC-00232;محادثات_بولار.docx;dialogue 15, réplique 32
 FUC-305;FUC-L06-01;1;1;verbe;;;Deƴƴude;ديـيـوذي;الصمت;document ENS;source_ENS_a_relire;ENS-FUC-06-01;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_6
 FUC-306;FUC-L06-01;1;2;verbe;;;Heɗitade;هيذيـتاذي;الإصغاء;document ENS;source_ENS_a_relire;ENS-FUC-06-02;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_6
 FUC-307;FUC-L06-01;1;3;verbe;;;Yeewtade;يـيـوتاذي;المراجعة;document ENS;source_ENS_a_relire;ENS-FUC-06-03;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_6
@@ -347,13 +347,13 @@ FUC-345;FUC-L06-04;1;6;verbe;;;Woppude;ووبّوذي;الكف عن;document ENS
 FUC-346;FUC-L06-04;1;7;mot;;;Fitina;فيتينا;شغب / فوضى;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-06-26;extrait_de_v3_pulaar;vocabulaire_Verbes de classe et de discipline
 FUC-347;FUC-L06-04;2;1;phrase;;;Waylude jullere.;;تغيير الكرسي;document ENS;source_ENS_a_relire;PHR-FUC-00149;جمل_بسيطة_من_بولار.docx;phrase 149
 FUC-348;FUC-L06-04;2;2;phrase;;;Yaltude yaasi.;;الخروج للخارج;document ENS;source_ENS_a_relire;PHR-FUC-00153;جمل_بسيطة_من_بولار.docx;phrase 153
-FUC-349;FUC-L06-04;2;3;phrase;;;Yeewtade lesson maa.;;راجع درسك;document ENS;source_ENS_a_relire;PHR-FUC-00127;جمل_بسيطة_من_بولار.docx;phrase 127
+FUC-349;FUC-L06-04;2;3;phrase;;;Yeewtade jannde maa.;;راجع درسك;document ENS;corrige_fuuta_tooro;PHR-FUC-00127;جمل_بسيطة_من_بولار.docx;phrase 127
 FUC-350;FUC-L06-04;2;4;phrase;;;Nattirde wonaa moyyi.;;التأخر ليس جيداً;document ENS;source_ENS_a_relire;PHR-FUC-00128;جمل_بسيطة_من_بولار.docx;phrase 128
 FUC-351;FUC-L06-04;2;5;phrase;;;Naatde nder klas.;;الدخول داخل القسم;document ENS;source_ENS_a_relire;PHR-FUC-00132;جمل_بسيطة_من_بولار.docx;phrase 132
 FUC-352;FUC-L06-04;2;6;phrase;;;Haaldude e minnam.;;المحاورة مع أخي الصغير;document ENS;source_ENS_a_relire;PHR-FUC-00134;جمل_بسيطة_من_بولار.docx;phrase 134
 FUC-353;FUC-L06-04;2;7;phrase;;;Jogitade deftere maa.;;احتفظ بكتابك;document ENS;source_ENS_a_relire;PHR-FUC-00135;جمل_بسيطة_من_بولار.docx;phrase 135
 FUC-354;FUC-L06-04;2;8;phrase;;;Labbinde klas fof.;;تنظيف القسم كله;document ENS;source_ENS_a_relire;PHR-FUC-00136;جمل_بسيطة_من_بولار.docx;phrase 136
-FUC-355;FUC-L06-04;2;9;phrase;;;Puddude lesson nan.;;البدء بالدرس الآن;document ENS;source_ENS_a_relire;PHR-FUC-00138;جمل_بسيطة_من_بولار.docx;phrase 138
+FUC-355;FUC-L06-04;2;9;phrase;;;Puddude jannde nan.;;البدء بالدرس الآن;document ENS;corrige_fuuta_tooro;PHR-FUC-00138;جمل_بسيطة_من_بولار.docx;phrase 138
 FUC-356;FUC-L06-04;2;10;phrase;;;Habbude waktu maa.;;انتظر وقتك;document ENS;source_ENS_a_relire;PHR-FUC-00140;جمل_بسيطة_من_بولار.docx;phrase 140
 FUC-357;FUC-L06-04;2;11;phrase;;;Moftude kaaye fof.;;جمع الأوراق كلها;document ENS;source_ENS_a_relire;PHR-FUC-00141;جمل_بسيطة_من_بولار.docx;phrase 141
 FUC-358;FUC-L06-04;2;12;phrase;;;Ommba deftere maa.;;أغلق كتابك;document ENS;source_ENS_a_relire;PHR-FUC-00144;جمل_بسيطة_من_بولار.docx;phrase 144
@@ -363,15 +363,15 @@ FUC-361;FUC-L06-04;2;15;phrase;;;Hollo deftere maa.;;اعرض كتابك;documen
 FUC-362;FUC-L06-04;2;16;phrase;;;Seerude e fitina.;;الابتعاد عن الشغب;document ENS;source_ENS_a_relire;PHR-FUC-00152;جمل_بسيطة_من_بولار.docx;phrase 152
 FUC-363;FUC-L06-04;2;17;phrase;;;Semtinde suka oo.;;توبيخ هذا الشاب;document ENS;source_ENS_a_relire;PHR-FUC-00145;جمل_بسيطة_من_بولار.docx;phrase 145
 FUC-364;FUC-L06-04;2;18;phrase;;;Itto deftere dow taabal.;;انزع الكتاب من فوق الطاولة;document ENS;source_ENS_a_relire;PHR-FUC-00139;جمل_بسيطة_من_بولار.docx;phrase 139
-FUC-365;FUC-L06-04;2;19;phrase;;;Faaminde lesson suka be.;;تفهيم الدرس للشباب;document ENS;source_ENS_a_relire;PHR-FUC-00150;جمل_بسيطة_من_بولار.docx;phrase 150
+FUC-365;FUC-L06-04;2;19;phrase;;;Faaminde jannde suka be.;;تفهيم الدرس للشباب;document ENS;corrige_fuuta_tooro;PHR-FUC-00150;جمل_بسيطة_من_بولار.docx;phrase 150
 FUC-366;FUC-L06-04;3;1;replique_dialogue;11;Professeur;Deeyin-ee jooni.;دِيـيِـينْ-إِي جُونِي.;اصمتوا (اهدأوا) الآن.;document ENS;source_ENS_a_relire;PHR-FUC-00223;محادثات_بولار.docx;dialogue 11, réplique 23
-FUC-367;FUC-L06-04;3;2;replique_dialogue;11;Élèves;Eey ustad.;إِي أُسْتَادْ.;نعم يا أستاذ.;document ENS;source_ENS_a_relire;PHR-FUC-00224;محادثات_بولار.docx;dialogue 11, réplique 24
-FUC-368;FUC-L06-04;3;3;replique_dialogue;14;Professeur;Woto ñeebe! naat.;وُوتُو نْيِيـبِي! نَاتْ.;لا تتأخر! ادخل.;document ENS;source_ENS_a_relire;PHR-FUC-00229;محادثات_بولار.docx;dialogue 14, réplique 29
-FUC-369;FUC-L06-04;3;4;replique_dialogue;14;Élève;Mi yardi-ma ustad.;مِي يَرْدِي-مَا أُسْتَادْ.;اعتذر (طلبت العفو) يا أستاذ.;document ENS;source_ENS_a_relire;PHR-FUC-00230;محادثات_بولار.docx;dialogue 14, réplique 30
-FUC-370;FUC-L06-04;3;5;replique_dialogue;16;Professeur;Laabal taabal-ma.;لَابَالْ تَاْبَالْ-مَا.;نظف طاولتك.;document ENS;source_ENS_a_relire;PHR-FUC-00233;محادثات_بولار.docx;dialogue 16, réplique 33
+FUC-367;FUC-L06-04;3;2;replique_dialogue;11;Élèves;Eey jannginoowo.;إِي جَنّْغِينُووُو.;نعم يا أستاذ.;document ENS;corrige_fuuta_tooro;PHR-FUC-00224;محادثات_بولار.docx;dialogue 11, réplique 24
+FUC-368;FUC-L06-04;3;3;replique_dialogue;14;Professeur;Woto neeɓ! Naat.;وُوتُو نِيبْ! نَاتْ.;لا تتأخر! ادخل.;document ENS;corrige_fuuta_tooro;PHR-FUC-00229;محادثات_بولار.docx;dialogue 14, réplique 29
+FUC-369;FUC-L06-04;3;4;replique_dialogue;14;Élève;Yaafo mi jannginoowo.;يَافُو مِي جَنّْغِينُووُو.;اعتذر (طلبت العفو) يا أستاذ.;document ENS;corrige_fuuta_tooro;PHR-FUC-00230;محادثات_بولار.docx;dialogue 14, réplique 30
+FUC-370;FUC-L06-04;3;5;replique_dialogue;16;Professeur;Laɓɓin taabal maa.;لَبِّينْ تَابَالْ مَا.;نظف طاولتك.;document ENS;corrige_fuuta_tooro;PHR-FUC-00233;محادثات_بولار.docx;dialogue 16, réplique 33
 FUC-371;FUC-L06-04;3;6;replique_dialogue;16;Élève;Mi moosti defte ɗe.;مِي مُوسْتِي دِفْتِي ضِي.;رتبتُ الكتب.;document ENS;source_ENS_a_relire;PHR-FUC-00234;محادثات_بولار.docx;dialogue 16, réplique 34
 FUC-372;FUC-L06-04;3;7;replique_dialogue;20;Professeur;Uddu damal ngal.;أُودُّو دَامَالْ نْغَال.;أغلق الباب.;document ENS;source_ENS_a_relire;PHR-FUC-00241;محادثات_بولار.docx;dialogue 20, réplique 41
-FUC-373;FUC-L06-04;3;8;replique_dialogue;20;Élève;Mbo nani, jam tan.;مْبُو نَانِي، جَمْ تَنْ.;إلى اللقاء، سلام فقط.;document ENS;source_ENS_a_relire;PHR-FUC-00242;محادثات_بولار.docx;dialogue 20, réplique 42
+FUC-373;FUC-L06-04;3;8;replique_dialogue;20;Élève;Haa yeeso, jam tan.;هَا يِيسُو، جَمْ تَنْ.;إلى اللقاء، سلام فقط.;document ENS;corrige_fuuta_tooro;PHR-FUC-00242;محادثات_بولار.docx;dialogue 20, réplique 42
 FUC-374;FUC-L07-01;1;1;mot;;;Goonga;غونغا;صدق;document ENS;source_ENS_a_relire;ENS-FUC-07-01;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_7
 FUC-375;FUC-L07-01;1;2;mot;;;Fennde;فيندي;كذب;document ENS;source_ENS_a_relire;ENS-FUC-07-02;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_7
 FUC-376;FUC-L07-01;1;3;mot;;;Teddugal;تيدّوغال;احترام;document ENS;source_ENS_a_relire;ENS-FUC-07-03;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_7
@@ -398,12 +398,12 @@ FUC-396;FUC-L07-03;1;3;mot;;;Lo'ere;لوؤيري;ضعف;document ENS;source_ENS_
 FUC-397;FUC-L07-03;1;4;mot;;;Adab;أدب;أدب;document ENS;source_ENS_a_relire;ENS-FUC-07-20;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_7
 FUC-398;FUC-L07-03;1;5;mot;;;Jikke;جيكّي;أمل;document ENS;source_ENS_a_relire;ENS-FUC-07-21;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_7
 FUC-399;FUC-L07-03;1;6;mot;;;Sari'a;سريعة;نظام;document ENS;source_ENS_a_relire;ENS-FUC-07-22;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_7
-FUC-400;FUC-L07-03;1;7;mot;;;Paykun;فايكون;طفل;document ENS;source_ENS_a_relire;ENS-FUC-07-23;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_7
+FUC-400;FUC-L07-03;1;7;mot;;;Cukalel;جُكَلِلْ;طفل;document ENS;corrige_fuuta_tooro;ENS-FUC-07-23;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_7
 FUC-401;FUC-L07-03;1;8;mot;;;Suka;سوكا;شاب;document ENS;source_ENS_a_relire;ENS-FUC-07-24;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_7
 FUC-402;FUC-L07-03;2;1;phrase;;;Dardal moyyi.;;موقف جيد;document ENS;source_ENS_a_relire;PHR-FUC-00171;جمل_بسيطة_من_بولار.docx;phrase 171
 FUC-403;FUC-L07-03;2;2;phrase;;;Sembe gorko.;;قوة الرجل;document ENS;source_ENS_a_relire;PHR-FUC-00172;جمل_بسيطة_من_بولار.docx;phrase 172
 FUC-404;FUC-L07-03;2;3;phrase;;;Sari'a janngirdu.;;نظام المدرسة;document ENS;source_ENS_a_relire;PHR-FUC-00176;جمل_بسيطة_من_بولار.docx;phrase 176
-FUC-405;FUC-L07-03;2;4;phrase;;;Paykun tinnitaade.;;الطفل يجتهد;document ENS;source_ENS_a_relire;PHR-FUC-00177;جمل_بسيطة_من_بولار.docx;phrase 177
+FUC-405;FUC-L07-03;2;4;phrase;;;Cukalel tinnitaade.;;الطفل يجتهد;document ENS;corrige_fuuta_tooro;PHR-FUC-00177;جمل_بسيطة_من_بولار.docx;phrase 177
 FUC-406;FUC-L07-03;2;5;phrase;;;Suka gorko.;;شاب رجل;document ENS;source_ENS_a_relire;PHR-FUC-00178;جمل_بسيطة_من_بولار.docx;phrase 178
 FUC-407;FUC-L07-03;2;6;phrase;;;Lo’ere suka.;;ضعف الشاب;document ENS;source_ENS_a_relire;PHR-FUC-00173;جمل_بسيطة_من_بولار.docx;phrase 173
 FUC-408;FUC-L07-04;1;1;mot;;;Konngol;كونغول;قول;document ENS;source_ENS_a_relire;ENS-FUC-07-25;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_7
@@ -414,7 +414,7 @@ FUC-412;FUC-L07-04;2;3;phrase;;;Teddugal no moyyi.;;الاحترام جيد;docu
 FUC-413;FUC-L07-04;2;4;phrase;;;Munyal ko gandal.;;الصبر علم;document ENS;source_ENS_a_relire;PHR-FUC-00159;جمل_بسيطة_من_بولار.docx;phrase 159
 FUC-414;FUC-L07-04;2;5;phrase;;;Tiɗnaare e gollude.;;المثابرة في العمل;document ENS;source_ENS_a_relire;PHR-FUC-00163;جمل_بسيطة_من_بولار.docx;phrase 163
 FUC-415;FUC-L07-04;2;6;phrase;;;Moyyere no heewi.;;الخير كثير;document ENS;source_ENS_a_relire;PHR-FUC-00166;جمل_بسيطة_من_بولار.docx;phrase 166
-FUC-416;FUC-L07-04;2;7;phrase;;;Hakkilo e lesson.;;التركيز في الدرس;document ENS;source_ENS_a_relire;PHR-FUC-00167;جمل_بسيطة_من_بولار.docx;phrase 167
+FUC-416;FUC-L07-04;2;7;phrase;;;Hakkilo e jannde.;;التركيز في الدرس;document ENS;corrige_fuuta_tooro;PHR-FUC-00167;جمل_بسيطة_من_بولار.docx;phrase 167
 FUC-417;FUC-L07-04;2;8;phrase;;;Peeñi e haalde.;;الوضوح في الكلام;document ENS;source_ENS_a_relire;PHR-FUC-00169;جمل_بسيطة_من_بولار.docx;phrase 169
 FUC-418;FUC-L07-04;2;9;phrase;;;Adab no moyyi.;;الأدب جيد;document ENS;source_ENS_a_relire;PHR-FUC-00174;جمل_بسيطة_من_بولار.docx;phrase 174
 FUC-419;FUC-L07-04;2;10;phrase;;;Sago am ko gandal.;;طموحي هو العلم;document ENS;source_ENS_a_relire;PHR-FUC-00161;جمل_بسيطة_من_بولار.docx;phrase 161
@@ -465,7 +465,7 @@ FUC-463;FUC-L08-03;2;2;phrase;;;Asbit e Juma.;;السبت والجمعة;documen
 FUC-464;FUC-L08-04;1;1;mot;;;Caggal;تـشاغّال;بَعْد;document ENS;source_ENS_a_relire;ENS-FUC-08-25;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_2_Theme_8
 FUC-465;FUC-L08-04;1;2;mot;;;Tiiɗi;;صعب;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-08-01;extrait_de_v3_pulaar;vocabulaire_État et temps
 FUC-466;FUC-L08-04;1;3;mot;;;Weeɓi;;سهل;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-08-02;extrait_de_v3_pulaar;vocabulaire_État et temps
-FUC-467;FUC-L08-04;2;1;phrase;;;Caggal lesson.;;بعد الدرس;document ENS;source_ENS_a_relire;PHR-FUC-00199;جمل_بسيطة_من_بولار.docx;phrase 199
+FUC-467;FUC-L08-04;2;1;phrase;;;Caggal jannde.;;بعد الدرس;document ENS;corrige_fuuta_tooro;PHR-FUC-00199;جمل_بسيطة_من_بولار.docx;phrase 199
 FUC-468;FUC-L08-04;2;2;phrase;;;Ñawɗo alaa ɗoo.;;لا يوجد مريض هنا;document ENS;source_ENS_a_relire;PHR-FUC-00183;جمل_بسيطة_من_بولار.docx;phrase 183
 FUC-469;FUC-L08-04;2;3;phrase;;;Belɗo sanne miin.;;مسرور جداً أنا;document ENS;source_ENS_a_relire;PHR-FUC-00188;جمل_بسيطة_من_بولار.docx;phrase 188
 FUC-470;FUC-L08-04;2;4;phrase;;;Altine mi gollude.;;الاثنين أنا أعمل;document ENS;source_ENS_a_relire;PHR-FUC-00194;جمل_بسيطة_من_بولار.docx;phrase 194
@@ -493,59 +493,49 @@ FUC-491;FUC-L09-02;1;3;verbe;;;Hokku;;أعطِ;corpus (non vérifié);A_valider_
 FUC-492;FUC-L09-02;1;4;verbe;;;Weltaa / Weltii;;يشعر بالتحسن / مسرور;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-09-12;extrait_de_v3_pulaar;vocabulaire_Conversation
 FUC-493;FUC-L09-02;1;5;verbe;;;Sikki;;يعتقد;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-09-13;extrait_de_v3_pulaar;vocabulaire_Conversation
 FUC-494;FUC-L09-02;1;6;verbe;;;Yetti;;شكر / أشكر;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-09-14;extrait_de_v3_pulaar;vocabulaire_Conversation
-FUC-495;FUC-L09-02;2;1;expression;;;Juumre/juumre;;عَصِير/ عَصائِر;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03333;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0042
-FUC-496;FUC-L09-02;2;2;expression;;;ñaamde lewlewndu;;عَشَاءٌ خَفِيفٌ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03352;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0080
-FUC-497;FUC-L09-02;2;3;expression;;;nanngude nguleeki;;نَزْلَةُ بَرْدٍ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03360;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0095
-FUC-498;FUC-L09-02;2;4;expression;;;Alaa towel;;ليست هناك منشفة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03308;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0005
-FUC-499;FUC-L09-02;2;5;expression;;;Aɗa suusi?;;هل تشعر بالملل؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03339;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0055
-FUC-500;FUC-L09-02;2;6;expression;;;siiri nastirde;;كَلِمَةُ السِّر;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03319;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0018
-FUC-501;FUC-L09-02;2;7;expression;;;Aɗa yaha soodde?;;هل تذهب للتسوق؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03320;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0019
-FUC-502;FUC-L09-02;2;8;expression;;;Miɗo weltii jooni;;أشعر بتحسن الآن;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03327;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0028
-FUC-503;FUC-L09-02;2;9;expression;;;hokku am tuubaako;;اعطني بعض التبغ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03312;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0009
-FUC-504;FUC-L09-02;2;10;expression;;;Mi yiɗaa ɗum;;لم أكن أريد هذا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03344;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0066
-FUC-505;FUC-L09-02;2;11;expression;;;Mi noddat kadi;;سوف أتصل ثانيةً;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03347;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0071
-FUC-506;FUC-L09-02;2;12;expression;;;Aɗa jogii kamera?;;هل لديك كاميرا؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03323;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0024
-FUC-507;FUC-L09-02;2;13;expression;;;Aɗa yiɗi janngude?;;هل تحب القراءة؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03313;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0011
-FUC-508;FUC-L09-02;2;14;expression;;;Ko bannge funnaange.;;إنها جهة الجنوب;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03340;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0056
-FUC-509;FUC-L09-02;2;15;expression;;;Aɗa yiɗi pijirlooji?;;هل تحب الألعاب؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03329;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0030
-FUC-510;FUC-L09-02;2;16;expression;;;Annoore ndee gollataa;;الإضاءة لا تعمل;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03343;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0065
-FUC-511;FUC-L09-02;2;17;phrase;;;Miin mi naamnaaki ɗuum.;;أنا لم أطلب ذلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03321;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0020
-FUC-512;FUC-L09-02;2;18;phrase;;;Ngaree, e dow jam.;;تعالى ، من فضلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03328;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0029
-FUC-513;FUC-L09-02;2;19;phrase;;;Joweeɗiɗi, e dow jam;;سبعاً ، من فضلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03331;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0033
-FUC-514;FUC-L09-02;2;20;phrase;;;Manchester e dow jam;;مانشستر من فضلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03332;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0034
-FUC-515;FUC-L09-02;2;21;phrase;;;Mbele ina woodi garanti?;;هل هناك ضمانا ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03348;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0073
-FUC-516;FUC-L09-02;2;22;phrase;;;Huunde fof ko anndinde?;;أي شيء لتعلنه ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03349;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0075
-FUC-517;FUC-L09-02;2;23;phrase;;;Mbele ko ɗum kuurse?;;هل هذا كوارتز ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03361;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0096
-FUC-518;FUC-L09-02;2;24;phrase;;;Aɗa jogii ɓiɓɓe na?;;هل لديك أطفال؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03304;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0001
-FUC-519;FUC-L09-02;2;25;phrase;;;Mbele aɗa woni Ameriknaajo?;;هل أنت أمريكي ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03311;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0008
-FUC-520;FUC-L09-02;2;26;phrase;;;Eey miɗo sikki noon;;نعم أعتقد ذلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03325;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0026
-FUC-521;FUC-L09-02;2;27;phrase;;;Mbele aɗa jogii njoɓdi?;;هل لديك مسترد ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03355;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0085
-FUC-522;FUC-L09-02;2;28;phrase;;;Kondisioner oo ina golla;;التكييف لا يعمل;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03315;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0013
-FUC-523;FUC-L09-02;2;29;phrase;;;Mi bettii kilooji ɗiɗi;;لقد رهنت جنيهان;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03324;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0025
-FUC-524;FUC-L09-02;2;30;phrase;;;Mi yetti mon jur;;شكراً لك جزيلاً;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03326;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0027
-FUC-525;FUC-L09-02;2;31;phrase;;;Koyngal am waɗii goonga;;حلمي أصبح حقيقة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03334;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0043
-FUC-526;FUC-L09-02;2;32;phrase;;;O nattii hoɗde ɗoo.;;لم يعد يقيم هنا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03341;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0060
-FUC-527;FUC-L09-02;2;33;phrase;;;Mi ɓuuɓtii suukara oo;;لقد سكبت الحساء;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03356;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0089
-FUC-528;FUC-L09-02;2;34;phrase;;;Hol nde puɗɗoto-ɗaa golle?;;متى تبدأ العمل؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03357;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0090
-FUC-529;FUC-L09-02;2;35;phrase;;;Mi yiɗi fijo karte;;أريد لعبة الورق;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03335;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0046
-FUC-530;FUC-L09-02;2;36;phrase;;;Miɗo jogii kees simme;;لدي صندوق سجائر;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03353;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0081
-FUC-531;FUC-L09-02;2;37;phrase;;;Miɗo jogii asiraagal yah-ngartaa;;لدى تأمين سياحي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03345;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0068
-FUC-532;FUC-L09-02;2;38;phrase;;;Miɗo yiɗi neldude wire;;أود إرسال برقية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03336;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0047
-FUC-533;FUC-L09-02;2;39;phrase;;;Kafe maa, e dow jam.;;قهوتك ، من فضلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03309;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0006
-FUC-534;FUC-L09-02;2;40;phrase;;;Hol no ɓesngu maa woniri?;;كيف حال أسرتك ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03310;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0007
-FUC-535;FUC-L09-02;2;41;phrase;;;Hol to nde filmaa ?;;أين تم تصويره ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03317;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0016
-FUC-536;FUC-L09-02;2;42;phrase;;;Mbele aɗa wondi e weelo?;;هل تشعر بالجوع؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03316;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0015
-FUC-537;FUC-L09-02;2;43;phrase;;;Miɗo sikki alaa ko bonnata;;لا أقصد أي أذية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03342;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0063
-FUC-538;FUC-L09-02;2;44;phrase;;;Miɗo wondi e sehilaaɓe am;;إنني مع أصدقائي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03338;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0050
-FUC-539;FUC-L09-02;2;45;phrase;;;On njaaraama, ɗum ina heddi.;;شكراً، هذا يكفي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03307;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0004
-FUC-540;FUC-L09-02;2;46;phrase;;;A don wada dume jonta?;;ماذا تفعل الآن؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03305;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0002
-FUC-541;FUC-L09-02;2;47;phrase;;;Hay gooto e maɓɓe woodaani.;;لا يوجد أي منها;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03354;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0082
-FUC-542;FUC-L09-02;2;48;phrase;;;Hol innde maa e limoore maa?;;ما اسمك ورقمك ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03350;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0076
-FUC-543;FUC-L09-02;2;49;phrase;;;Mi alaa haaju e hay huunde;;لا أحتاج أي شيء;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03359;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0094
-FUC-544;FUC-L09-02;2;50;phrase;;;Kadi yo o wuur e asamaan;;وأسكنه في الجنة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03337;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0049
-FUC-545;FUC-L09-02;2;51;phrase;;;Hol to telefoŋ ɓurɗo ɓadaade woni?;;أين أقرب هاتف ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03351;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0077
-FUC-546;FUC-L09-02;2;52;phrase;;;Ko ina wona waktu gooto e feccere;;حوالي ساعة ونصف;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03330;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0031
-FUC-547;FUC-L09-02;2;53;phrase;;;Hol no foti ko ekipaaji ɗii njoɓata?;;كم سعر الطاقم ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03346;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0069
+FUC-496;FUC-L09-02;2;1;expression;;;ñaamde lewlewndu;;عَشَاءٌ خَفِيفٌ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03352;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0080
+FUC-497;FUC-L09-02;2;2;expression;;;nanngude nguleeki;;نَزْلَةُ بَرْدٍ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03360;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0095
+FUC-499;FUC-L09-02;2;3;expression;;;Aɗa suusi?;;هل تشعر بالملل؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03339;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0055
+FUC-500;FUC-L09-02;2;4;expression;;;siiri nastirde;;كَلِمَةُ السِّر;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03319;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0018
+FUC-501;FUC-L09-02;2;5;expression;;;Aɗa yaha soodde?;;هل تذهب للتسوق؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03320;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0019
+FUC-502;FUC-L09-02;2;6;expression;;;Miɗo weltii jooni;;أشعر بتحسن الآن;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03327;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0028
+FUC-503;FUC-L09-02;2;7;expression;;;hokku am tuubaako;;اعطني بعض التبغ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03312;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0009
+FUC-504;FUC-L09-02;2;8;expression;;;Mi yiɗaa ɗum;;لم أكن أريد هذا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03344;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0066
+FUC-505;FUC-L09-02;2;9;expression;;;Mi noddat kadi;;سوف أتصل ثانيةً;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03347;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0071
+FUC-506;FUC-L09-02;2;10;expression;;;Aɗa jogii kamera?;;هل لديك كاميرا؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03323;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0024
+FUC-507;FUC-L09-02;2;11;expression;;;Aɗa yiɗi janngude?;;هل تحب القراءة؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03313;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0011
+FUC-509;FUC-L09-02;2;12;expression;;;Aɗa yiɗi pijirlooji?;;هل تحب الألعاب؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03329;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0030
+FUC-510;FUC-L09-02;2;13;expression;;;Annoore ndee gollataa;;الإضاءة لا تعمل;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03343;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0065
+FUC-511;FUC-L09-02;2;14;phrase;;;Miin mi naamnaaki ɗuum.;;أنا لم أطلب ذلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03321;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0020
+FUC-512;FUC-L09-02;2;15;phrase;;;Ngaree, e dow jam.;;تعالى ، من فضلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03328;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0029
+FUC-513;FUC-L09-02;2;16;phrase;;;Joweeɗiɗi, e dow jam;;سبعاً ، من فضلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03331;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0033
+FUC-514;FUC-L09-02;2;17;phrase;;;Manchester e dow jam;;مانشستر من فضلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03332;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0034
+FUC-515;FUC-L09-02;2;18;phrase;;;Mbele ina woodi garanti?;;هل هناك ضمانا ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03348;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0073
+FUC-516;FUC-L09-02;2;19;phrase;;;Huunde fof ko anndinde?;;أي شيء لتعلنه ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03349;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0075
+FUC-517;FUC-L09-02;2;20;phrase;;;Mbele ko ɗum kuurse?;;هل هذا كوارتز ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03361;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0096
+FUC-518;FUC-L09-02;2;21;phrase;;;Aɗa jogii ɓiɓɓe na?;;هل لديك أطفال؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03304;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0001
+FUC-519;FUC-L09-02;2;22;phrase;;;Mbele aɗa woni Ameriknaajo?;;هل أنت أمريكي ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03311;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0008
+FUC-520;FUC-L09-02;2;23;phrase;;;Eey miɗo sikki noon;;نعم أعتقد ذلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03325;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0026
+FUC-521;FUC-L09-02;2;24;phrase;;;Mbele aɗa jogii njoɓdi?;;هل لديك مسترد ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03355;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0085
+FUC-526;FUC-L09-02;2;25;phrase;;;O nattii hoɗde ɗoo.;;لم يعد يقيم هنا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03341;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0060
+FUC-528;FUC-L09-02;2;26;phrase;;;Hol nde puɗɗoto-ɗaa golle?;;متى تبدأ العمل؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03357;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0090
+FUC-529;FUC-L09-02;2;27;phrase;;;Mi yiɗi fijo karte;;أريد لعبة الورق;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03335;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0046
+FUC-530;FUC-L09-02;2;28;phrase;;;Miɗo jogii kees simme;;لدي صندوق سجائر;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03353;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0081
+FUC-531;FUC-L09-02;2;29;phrase;;;Miɗo jogii asiraagal yah-ngartaa;;لدى تأمين سياحي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03345;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0068
+FUC-533;FUC-L09-02;2;30;phrase;;;Kafe maa, e dow jam.;;قهوتك ، من فضلك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03309;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0006
+FUC-534;FUC-L09-02;2;31;phrase;;;Hol no ɓesngu maa woniri?;;كيف حال أسرتك ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03310;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0007
+FUC-535;FUC-L09-02;2;32;phrase;;;Hol to nde filmaa ?;;أين تم تصويره ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03317;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0016
+FUC-536;FUC-L09-02;2;33;phrase;;;Mbele aɗa wondi e weelo?;;هل تشعر بالجوع؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03316;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0015
+FUC-537;FUC-L09-02;2;34;phrase;;;Miɗo sikki alaa ko bonnata;;لا أقصد أي أذية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03342;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0063
+FUC-538;FUC-L09-02;2;35;phrase;;;Miɗo wondi e sehilaaɓe am;;إنني مع أصدقائي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03338;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0050
+FUC-539;FUC-L09-02;2;36;phrase;;;On njaaraama, ɗum ina heddi.;;شكراً، هذا يكفي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03307;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0004
+FUC-541;FUC-L09-02;2;37;phrase;;;Hay gooto e maɓɓe woodaani.;;لا يوجد أي منها;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03354;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0082
+FUC-542;FUC-L09-02;2;38;phrase;;;Hol innde maa e limoore maa?;;ما اسمك ورقمك ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03350;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0076
+FUC-543;FUC-L09-02;2;39;phrase;;;Mi alaa haaju e hay huunde;;لا أحتاج أي شيء;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03359;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0094
+FUC-544;FUC-L09-02;2;40;phrase;;;Kadi yo o wuur e asamaan;;وأسكنه في الجنة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03337;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0049
+FUC-545;FUC-L09-02;2;41;phrase;;;Hol to telefoŋ ɓurɗo ɓadaade woni?;;أين أقرب هاتف ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03351;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0077
+FUC-546;FUC-L09-02;2;42;phrase;;;Ko ina wona waktu gooto e feccere;;حوالي ساعة ونصف;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03330;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0031
+FUC-547;FUC-L09-02;2;43;phrase;;;Hol no foti ko ekipaaji ɗii njoɓata?;;كم سعر الطاقم ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03346;Classeur1.csv (arabic_hassaniya_pulaar_trilingual.csv);TRIL-PUL-0069
 FUC-548;FUC-L10-01;1;1;mot;;;Golle;;أشغال / أعمال;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-10-01;extrait_de_v3_pulaar;vocabulaire_Vie Quotidienne
 FUC-549;FUC-L10-01;1;2;mot;;;Jamma;;المساء / الليل;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-10-02;extrait_de_v3_pulaar;vocabulaire_Vie Quotidienne
 FUC-550;FUC-L10-01;1;3;mot;;;Jaŋde;;دراسة / حصص دراسية;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-10-03;extrait_de_v3_pulaar;vocabulaire_Vie Quotidienne
@@ -568,15 +558,13 @@ FUC-566;FUC-L11-01;1;8;mot;;;Walla;;أو;corpus (non vérifié);A_valider_locute
 FUC-567;FUC-L11-01;2;1;phrase;;;Koppi kaayitaaji walla paaspoor;;صُوْرَةٌ عَنِ الهُوِيَّةِ أَوْ جَوَازِ السَّفَرِ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02896;Classeur1.csv (arabic_pulaar.csv);PUL-1672
 FUC-568;FUC-L11-02;1;1;mot;;;Ngam;;من أجل / لكي;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-11-09;extrait_de_v3_pulaar;vocabulaire_Éducation
 FUC-569;FUC-L11-02;1;2;verbe;;;Jannginde;;التدريس / التعليم;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-11-10;extrait_de_v3_pulaar;vocabulaire_Éducation
-FUC-570;FUC-L11-02;1;3;expression;;;Sanu;;السَّلَامُ عَلَيْكُمْ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02799;"Classeur1.csv (arabic_pulaar.csv; arabic_hassaniya_pulaar_trilingual.csv)";PUL-1574
-FUC-571;FUC-L11-02;1;4;expression;;;Jannde aroore;;الدَّرْسُ التَّالِي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02815;Classeur1.csv (arabic_pulaar.csv);PUL-1590
-FUC-572;FUC-L11-02;1;5;expression;;;Binndol ngol;;النَّصّ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02846;Classeur1.csv (arabic_pulaar.csv);PUL-1621
-FUC-573;FUC-L11-02;1;6;expression;;;Baaba: Eey;;الوالد: نعم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02879;Classeur1.csv (arabic_pulaar.csv);PUL-1654
-FUC-574;FUC-L11-02;1;7;expression;;;Siyno: Hashim;;التَّوْقِيْع : هَاشِم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02892;Classeur1.csv (arabic_pulaar.csv);PUL-1667
-FUC-575;FUC-L11-02;1;8;expression;;;Foto neɗɗo;;صُوْرَةٌ شَخْصِيّةٌ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02895;Classeur1.csv (arabic_pulaar.csv);PUL-1671
+FUC-571;FUC-L11-02;1;3;expression;;;Jannde aroore;;الدَّرْسُ التَّالِي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02815;Classeur1.csv (arabic_pulaar.csv);PUL-1590
+FUC-572;FUC-L11-02;1;4;expression;;;Binndol ngol;;النَّصّ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02846;Classeur1.csv (arabic_pulaar.csv);PUL-1621
+FUC-573;FUC-L11-02;1;5;expression;;;Baaba: Eey;;الوالد: نعم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02879;Classeur1.csv (arabic_pulaar.csv);PUL-1654
+FUC-575;FUC-L11-02;1;6;expression;;;Foto neɗɗo;;صُوْرَةٌ شَخْصِيّةٌ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02895;Classeur1.csv (arabic_pulaar.csv);PUL-1671
 FUC-576;FUC-L11-03;1;1;expression;;;Janngude ngam jaŋde;;القراءة من أجل التثقيف;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02057;Classeur1.csv (arabic_pulaar.csv);PUL-0824
 FUC-577;FUC-L11-03;1;2;expression;;;Porogaraam belɗo, yuɓɓondirɗo.;;بَرْنامَجٌ لَطِيفٌ وَمُرَتَّبٌ.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02851;Classeur1.csv (arabic_pulaar.csv);PUL-1626
-FUC-578;FUC-L11-03;1;3;expression;;;Cukalel: Jam hiiri!;;الطفل: صباح النور!;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02861;Classeur1.csv (arabic_pulaar.csv);PUL-1636
+FUC-578;FUC-L11-03;1;3;expression;;;Cukalel: Jam hiiri!;;الطفل: مساء الخير!;corpus (non vérifié);corrige_fuuta_tooro;PHR-FUC-02861;Classeur1.csv (arabic_pulaar.csv);PUL-1636
 FUC-579;FUC-L11-03;1;4;expression;;;Baaba: On njaaraama;;الوالد: إلى اللقاء;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02885;Classeur1.csv (arabic_pulaar.csv);PUL-1660
 FUC-580;FUC-L11-03;1;5;expression;;;Seede adres hoɗorde;;إِثْبَاتُ عُنْوَانِ السَّكَنِ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02897;Classeur1.csv (arabic_pulaar.csv);PUL-1673
 FUC-581;FUC-L11-03;2;1;phrase;;;Binndol ko waktu gooto;;الكتابةُ ساعةٌ واحدة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02069;Classeur1.csv (arabic_pulaar.csv);PUL-0836
@@ -586,7 +574,7 @@ FUC-584;FUC-L11-03;2;4;phrase;;;Cukalel: Ko mi Misiranaajo;;الطفل: أنا �
 FUC-585;FUC-L11-03;2;5;phrase;;;"""Gooto, ɗiɗo, tati, nayi"".";;"""واحد، اثنان، ثلاثة، أربعة""";corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02491;Classeur1.csv (arabic_pulaar.csv);PUL-1265
 FUC-586;FUC-L11-03;2;6;phrase;;;Jaagorɗo oo: A jaaraama!;;الْمُعَلِّمُ : أَهْلًا وَسَهْلًا بِكُمْ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02832;Classeur1.csv (arabic_pulaar.csv);PUL-1607
 FUC-587;FUC-L11-03;2;7;phrase;;;Almuɓɓe: On njaaraama, jannginoowo!;;الطُّلّابُ: أَهْلًا بِكُمْ يا أُسْتَاذُ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02833;Classeur1.csv (arabic_pulaar.csv);PUL-1608
-FUC-588;FUC-L11-03;2;8;phrase;;;Gardiiɗo kisal: Jam hiiri!;;رجل الأمن: صباح الخير!;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02860;Classeur1.csv (arabic_pulaar.csv);PUL-1635
+FUC-588;FUC-L11-03;2;8;phrase;;;Gardiiɗo kisal: Jam hiiri!;;رجل الأمن: مساء الخير!;corpus (non vérifié);corrige_fuuta_tooro;PHR-FUC-02860;Classeur1.csv (arabic_pulaar.csv);PUL-1635
 FUC-589;FUC-L11-03;2;9;phrase;;;Gardiiɗo kisal: On njaaraama.;;رجل الأمن: إلى اللقاء.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02886;Classeur1.csv (arabic_pulaar.csv);PUL-1661
 FUC-590;FUC-L11-03;2;10;phrase;;;Miɗo wiyee Khalid Mahmuud;;اسْمِي خَالِد مَحْمُود;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02801;Classeur1.csv (arabic_pulaar.csv);PUL-1576
 FUC-591;FUC-L11-03;2;11;phrase;;;Ustugol kuutoragol kaɓirɗe binndaaɗe;;التقليل من عمليّة استخدام المواد المطبوعة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02100;Classeur1.csv (arabic_pulaar.csv);PUL-0867
@@ -616,55 +604,49 @@ FUC-614;FUC-L11-03;2;34;phrase;;;Mi weltiima no feewi, Doktoor Khalid;;فُرْ�
 FUC-615;FUC-L11-03;2;35;phrase;;;Mi weltiima no feewi, Miss Suad;;فُرْصَة سَعِيدَة آنِسَة سُعَاد;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02814;Classeur1.csv (arabic_pulaar.csv);PUL-1589
 FUC-616;FUC-L11-03;2;36;phrase;;;Hollirde ko njanngu-ɗaa caggal nde paam-ɗaa ɗum;;التعبير عن المقروء بعد فهمه;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02055;Classeur1.csv (arabic_pulaar.csv);PUL-0822
 FUC-617;FUC-L11-03;2;37;phrase;;;Yeewtere ndee waɗii hojomaaji sappo e joyi.;;المحادثةُ لمدّة خمس عشرة دقيقة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02071;Classeur1.csv (arabic_pulaar.csv);PUL-0838
-FUC-618;FUC-L11-03;2;38;phrase;;;Sifaa tataɓo oo : ko jaŋde e-learning;;السيناريو الثالث: الذي هو التعليم الإلكتروني;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02496;Classeur1.csv (arabic_pulaar.csv);PUL-1270
-FUC-619;FUC-L11-03;2;39;phrase;;;Almuudo: Eey, oo ko sehil am Faatima.;;الطالبة: نَعَمْ، هَذِهِ صَدِيقَتِي فَاطِمَة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02806;Classeur1.csv (arabic_pulaar.csv);PUL-1581
-FUC-620;FUC-L11-03;2;40;phrase;;;Aɗa jogii sehilaaɓe heewɓe e Facebook, Hatem?;;لَدَيْكَ أَصْدِقَاءُ كَثِيرُونَ عَلَى الْفَيْسْبُوك يَا حَاتِم؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02816;Classeur1.csv (arabic_pulaar.csv);PUL-1591
-FUC-621;FUC-L11-03;2;41;phrase;;;Mbele aɗa jogii miñiraaɓe rewɓe e worɓe?;;هَلْ لَدَيْكَ إِخْوَةٌ أَوْ أَخَوَاتٌ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02823;Classeur1.csv (arabic_pulaar.csv);PUL-1598
-FUC-622;FUC-L11-03;2;42;phrase;;;Gardiiɗo kisal: Hoto cikkito, hol innde maa?;;رجل الأمن: لا تقلق، ما اسمك؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02868;Classeur1.csv (arabic_pulaar.csv);PUL-1643
-FUC-623;FUC-L11-03;2;43;phrase;;;Cukalel ngel: Mi yahri ko duubi sappo;;الطفل: عندي عشر سنوات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02873;Classeur1.csv (arabic_pulaar.csv);PUL-1648
-FUC-624;FUC-L11-03;2;44;phrase;;;Jaagorgal kisal: Aɗa anndi adres ɓesngu maa?;;رجل الأمن: هل تعرف عنوان أسرتك؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02874;Classeur1.csv (arabic_pulaar.csv);PUL-1649
-FUC-625;FUC-L11-03;2;45;phrase;;;Baaba: Goonga... Yettoore Alla. A don toy?;;الوالد: حقا... الحمد لله. أين أنتم؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02881;Classeur1.csv (arabic_pulaar.csv);PUL-1656
-FUC-626;FUC-L11-03;2;46;phrase;;;Nguurndam alaa ko ganndal e nehdi alaa.;;فلا حياة من دون العلم والتعليم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02074;Classeur1.csv (arabic_pulaar.csv);PUL-0841
-FUC-627;FUC-L11-03;2;47;phrase;;;Kalitee haaldude, hollirde maanaa, e golle moƴƴe;;جودة النطق، وتمثيل المعنى، والأداء الجيد;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02051;Classeur1.csv (arabic_pulaar.csv);PUL-0818
-FUC-628;FUC-L11-03;2;48;phrase;;;On njaaraama Emad, yettoode Alla. Mi jammu.;;أَهْلًا عِماد، الحَمْدُ لِلَّهِ . بِخَيْرٍ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02848;Classeur1.csv (arabic_pulaar.csv);PUL-1623
-FUC-629;FUC-L11-03;2;49;phrase;;;Jaagorgal kisal : Hol ngenndi maa ?;;رجل الأمن: ما جنسيتك؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02870;Classeur1.csv (arabic_pulaar.csv);PUL-1645
-FUC-630;FUC-L11-03;2;50;phrase;;;Waawde yiylaade e heɓde kabaruuji e nofru;;التمكّن من البحث والحصول على المعلومات بسهولةٍ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02094;Classeur1.csv (arabic_pulaar.csv);PUL-0861
-FUC-631;FUC-L11-03;2;51;phrase;;;Anndinde tolno e doole pottital hakkunde sosiyeteeji;;تحديد مُعدّل وقوة المنافسة بين المُنشآت;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02061;Classeur1.csv (arabic_pulaar.csv);PUL-0828
-FUC-632;FUC-L11-03;2;52;phrase;;;Janngude fartaŋŋeeji yeeyde ngam anndude kulhuli garooji;;دراسة الفُرص الخاصة بالتسويق من أجل تحديد التهديدات في المستقبل;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02062;Classeur1.csv (arabic_pulaar.csv);PUL-0829
-FUC-633;FUC-L11-03;2;53;phrase;;;Gardiiɗo kisal: Kadi hol to baaba maa woni?;;رجل الأمن: وأين والدك؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02866;Classeur1.csv (arabic_pulaar.csv);PUL-1641
-FUC-634;FUC-L11-03;2;54;phrase;;;Gardiiɗo kisal: Aɗa siftora tonngoode telefoŋ baaba maa?;;رجل الأمن: هل تتذكر رقم هاتف والدك؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02876;Classeur1.csv (arabic_pulaar.csv);PUL-1651
-FUC-635;FUC-L11-03;2;55;phrase;;;Ustugol njoɓdi kaalis, kam e golle e waktu.;;تقليل التّكلفة الماليّة، بالإضافة للجهد، والوقت;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02096;Classeur1.csv (arabic_pulaar.csv);PUL-0863
-FUC-636;FUC-L11-03;2;56;phrase;;;Baawgol jannginoowo waɗde wiɗto koyɗol ko o yiɗi;;قدرة المدرس على عمل استطلاع بسيط لما يريد;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02042;Classeur1.csv (arabic_pulaar.csv);PUL-0809
-FUC-637;FUC-L11-03;2;57;phrase;;;"""Yiyngo ministeer oo ina waɗi senaareeji tati :";;"""وكانت رؤية الوزارة ثلاثة سيناريوهات:";corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02493;Classeur1.csv (arabic_pulaar.csv);PUL-1267
-FUC-638;FUC-L11-03;2;58;phrase;;;Ɓeydude limoore sarwisaaji e marsandiisuuji e nder luumooji;;رفع عدد الخدمات والسلع في الأسواق;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02162;Classeur1.csv (arabic_pulaar.csv);PUL-0929
-FUC-639;FUC-L11-03;2;59;phrase;;;Cukalel ngel: Mbi'etee-mi ko Shaaker Abdel Gaafur Al-Asyuti;;الطفل: اسمي شاكر عبد الغفور الأسيوطي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02869;Classeur1.csv (arabic_pulaar.csv);PUL-1644
-FUC-640;FUC-L11-03;2;60;phrase;;;Gardiiɗo kisal: Min ngoni ko sara damal tataɓal.;;رجل الأمن: نحن بجانب البوابة رقم ثلاثة.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02882;Classeur1.csv (arabic_pulaar.csv);PUL-1657
-FUC-641;FUC-L11-03;2;61;phrase;;;Mbele oo suka debbo juutɗo ko miñi maa debbo?;;هَذِهِ الْبِنْتُ الْقَصِيرِةُ هِيَ أُخْتُكَ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02826;Classeur1.csv (arabic_pulaar.csv);PUL-1601
-FUC-642;FUC-L11-03;2;62;phrase;;;Janngude ngam mooftude hujjaaji e geɗe dow toɓɓere wootere;;القراءة لجمع البراهين والحقائق لموضوع معين;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02058;Classeur1.csv (arabic_pulaar.csv);PUL-0825
-FUC-643;FUC-L11-03;2;63;phrase;;;Kadi ko mi janngoowo e duɗal jaaɓi haaɗtirde gootal.;;وَأَنَا طَالِبَةٌ فِي نَفْسِ الْجَامِعَةِ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02808;Classeur1.csv (arabic_pulaar.csv);PUL-1583
-FUC-644;FUC-L11-03;2;64;phrase;;;Almuɓɓe: Jam, yurmeende, e barke Alla won e mon.;;الطُّلّابُ : وَعَلَيْكُم السَّلامُ ورَحْمَةُ اللهِ وَبَركَاتُه;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02831;Classeur1.csv (arabic_pulaar.csv);PUL-1606
-FUC-645;FUC-L11-03;2;65;phrase;;;Eɗen ɗaminii doole yeeyirde keertiiɗe e nder nokkuuji yeeyirde;;توقع القوّة الخاصة في البيع ضمن مناطق المبيعات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02063;Classeur1.csv (arabic_pulaar.csv);PUL-0830
-FUC-646;FUC-L11-03;2;66;phrase;;;Noy? Miɗo wiyee Salim Reza, jeyaaɗo to leydi Inndo.;;كَيْفَ الْحَالُ؟ أَنَا اسْمِي سَلِيم رِضا، مِنَ الْهِنْد;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02853;Classeur1.csv (arabic_pulaar.csv);PUL-1628
-FUC-647;FUC-L11-03;2;67;phrase;;;Ɗee ko natal am e sehilaaɓe am e ɓesngu am.;;هِيَ صُوَرٌ لِي مَعَ أَصْدِقائِي وَأُسْرَتِي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02819;Classeur1.csv (arabic_pulaar.csv);PUL-1594
-FUC-648;FUC-L11-03;2;68;phrase;;;Eey, miɗo jogii miñi am mawɗo e miñi am debbo.;;نَعَمْ لَدَيَّ أَخٌ كَبِيرٌ وَأُخْتٌ صَغِيرَةٌ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02824;Classeur1.csv (arabic_pulaar.csv);PUL-1599
-FUC-649;FUC-L11-03;2;69;phrase;;;Jaagorɗo oo : Min teddiniima e tawtoreede mon, on njaaraama.;;الْمُعَلِّمُ: تَشَرَّفْنَا بِكُمْ، شُكْرًا لَكُمْ.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02841;Classeur1.csv (arabic_pulaar.csv);PUL-1616
-FUC-650;FUC-L11-03;2;70;phrase;;;Jaŋde ina hiisee e geɗe ɓurɗe teeŋtude ɗe neɗɗo faarnotoo.;;يعتبر التعليم من أهمّ الأمور التي يحرص عليها الإنسان;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02073;Classeur1.csv (arabic_pulaar.csv);PUL-0840
-FUC-651;FUC-L11-03;2;71;phrase;;;Eey, ko mi Jordaniijo, ummoriiɗo wuro Ammaan. Kadi aan, Doktoor?;;نَعَمْ، أَنَا أُرْدُنِّيَّةٌ مِنْ مَدِينَةِ عَمَّان. وَأَنْتَ يَا دُكْتُور؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02810;Classeur1.csv (arabic_pulaar.csv);PUL-1585
-FUC-652;FUC-L11-03;2;72;phrase;;;Sifaa 1 : Gargol almudɓe timmungol e nder suudu janngirdu;;السيناريو الأول: حضور الطالبات كاملا داخل الغرفة الصفية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02494;Classeur1.csv (arabic_pulaar.csv);PUL-1268
-FUC-653;FUC-L11-03;2;73;phrase;;;Gardiiɗo kisal : Yaafo mi, seydi Abdul Ghafour. A jabbama.;;رجل الأمن: عفوا سيد عبد الغفور. لا شكر على واجب;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02884;Classeur1.csv (arabic_pulaar.csv);PUL-1659
-FUC-654;FUC-L11-03;2;74;phrase;;;Miin ko mi porfeseer to duɗal jaaɓi haaɗtirde Qatar. Be ma?;;أَنَا أُسْتَاذٌ فِي جَامِعَةِ قَطَر. وَأَنْتِ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02807;Classeur1.csv (arabic_pulaar.csv);PUL-1582
-FUC-655;FUC-L11-03;2;75;phrase;;;Bana ni. Miɗo jogii ko ɓuri teemedde tati sehilaaɓe e Facebook.;;فِعْلًا. عِنْدِي أَكْثَرُ مِنْ ثَلَاثِمِئَةِ صَدِيقٍ عَلَى الْفَيْسْبُوك;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02817;Classeur1.csv (arabic_pulaar.csv);PUL-1592
-FUC-656;FUC-L11-03;2;76;phrase;;;"Ko oo woni yumma am; ko debbo galle, jannguɗo, baawɗo defde.";;وَهَذِهِ أُمِّي هِيَ رَبَّةُ بَيْتٍ، وَهِيَ امْرَأَةٌ مُتَعَلِّمةٌ وَمَاهِرَةٌ فِي الطَّبْخِ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02822;Classeur1.csv (arabic_pulaar.csv);PUL-1597
-FUC-657;FUC-L11-03;2;77;phrase;;;Sosde jikkuuji kesi, tawa ina lomtoo njiimaandi jaŋde e yiɗde binndol.;;تشكيل ميول جديدة متمثلة بالميل إلى القراءة، وحب الكتابة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02054;Classeur1.csv (arabic_pulaar.csv);PUL-0821
-FUC-658;FUC-L11-03;2;78;phrase;;;Waawde juuttinde e ustude distance, e ittude caɗeele waktu e nokku.;;التمكّن من تقصير المسافات واختزالها، وإلغاء الحاجز الزمنيّ، والمكانيّ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02095;Classeur1.csv (arabic_pulaar.csv);PUL-0862
-FUC-659;FUC-L11-03;2;79;phrase;;;Woɗɗito sehilaaɓe bonɓe, ɓeydu jokkondirde e banndiraaɓe e yimɓe yiɗɓe janngude.;;الابتعاد عن رُفقاء السّوء، والانخراط بشكلٍ أكبر مع زُملاء الدّراسة، والأشخاص الذّينَ يُحبّونَ التّعلُم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02112;Classeur1.csv (arabic_pulaar.csv);PUL-0879
-FUC-660;FUC-L11-03;2;80;phrase;;;Ƴellitde ngalu ɗemɗe, heɓde kelme kese, e janngude sifaaji ɗemɗe kese.;;تطوير الثروة اللغوية، واكتساب مفردات لغوية، وأساليب لغوية جديدة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02053;Classeur1.csv (arabic_pulaar.csv);PUL-0820
-FUC-661;FUC-L11-03;2;81;phrase;;;Woppude nokku keewɗo toɗɗaaɗo ngam mahngo, e huutoraade ɗum e golle goɗɗe.;;توفير الكثير من المساحات المقررة للبناء، واستغلالها في نشاطات أخرى;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02097;Classeur1.csv (arabic_pulaar.csv);PUL-0864
-FUC-662;FUC-L11-03;2;82;phrase;;;Tomaa: Miin ko mi Tomaa, ko mi almuudo, mi jeyaa ko Farayse;;تُومَاس: أَنَا تُومَاس، أَنَا طالِبٌ، أَنَا مِنْ فَرَنْسَا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02840;Classeur1.csv (arabic_pulaar.csv);PUL-1615
-FUC-663;FUC-L11-03;2;83;phrase;;;Muhammadu: Mbiyetee mi ko Muhammadu, ko mi hiisawal, mi jeyaa ko Malaysi;;مُحَمَّد: اِسْمِي مُحَمَّدٌ، أَنَا مُحاسِبٌ، أَنَا مِنْ مَالِيزيَا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02835;Classeur1.csv (arabic_pulaar.csv);PUL-1610
-FUC-664;FUC-L11-03;2;84;phrase;;;Fatih: Miin mbiyeteemi Fatih, ko mi injenieer, mi ummorii ko leydi Turki.;;فاتِح: اِسْمِي فاتِحٌ، أَنَا مُهَنْدِسٌ، أَنَا مِنْ تُرْكِيَا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02837;Classeur1.csv (arabic_pulaar.csv);PUL-1612
-FUC-665;FUC-L11-03;2;85;phrase;;;Kumar: Miin mbiyeteemi Kumar, ko mi jaayndiyanke, mi ummorii ko leydi Indiya.;;كُومَار: اِسْمِي كُومَار، أنَا صَحَفِيٌّ، أنَا مِنَ الْهِنْدِ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02839;Classeur1.csv (arabic_pulaar.csv);PUL-1614
-FUC-666;FUC-L11-03;2;86;phrase;;;Sarɗiiji keertiiɗi : Ko ɗeen fannuuji janngetee e nder keertinagol mum en tokosol.;;متطلبات التخصص: وهي المواد المقرر تدريسها في تخصصاتهم الفرعية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02047;Classeur1.csv (arabic_pulaar.csv);PUL-0814
+FUC-619;FUC-L11-03;2;38;phrase;;;Almuudo: Eey, oo ko sehil am Faatima.;;الطالبة: نَعَمْ، هَذِهِ صَدِيقَتِي فَاطِمَة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02806;Classeur1.csv (arabic_pulaar.csv);PUL-1581
+FUC-620;FUC-L11-03;2;39;phrase;;;Aɗa jogii sehilaaɓe heewɓe e Facebook, Hatem?;;لَدَيْكَ أَصْدِقَاءُ كَثِيرُونَ عَلَى الْفَيْسْبُوك يَا حَاتِم؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02816;Classeur1.csv (arabic_pulaar.csv);PUL-1591
+FUC-621;FUC-L11-03;2;40;phrase;;;Mbele aɗa jogii miñiraaɓe rewɓe e worɓe?;;هَلْ لَدَيْكَ إِخْوَةٌ أَوْ أَخَوَاتٌ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02823;Classeur1.csv (arabic_pulaar.csv);PUL-1598
+FUC-622;FUC-L11-03;2;41;phrase;;;Gardiiɗo kisal: Hoto cikkito, hol innde maa?;;رجل الأمن: لا تقلق، ما اسمك؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02868;Classeur1.csv (arabic_pulaar.csv);PUL-1643
+FUC-623;FUC-L11-03;2;42;phrase;;;Cukalel ngel: Mi yahri ko duubi sappo;;الطفل: عندي عشر سنوات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02873;Classeur1.csv (arabic_pulaar.csv);PUL-1648
+FUC-624;FUC-L11-03;2;43;phrase;;;Jaagorgal kisal: Aɗa anndi adres ɓesngu maa?;;رجل الأمن: هل تعرف عنوان أسرتك؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02874;Classeur1.csv (arabic_pulaar.csv);PUL-1649
+FUC-626;FUC-L11-03;2;44;phrase;;;Nguurndam alaa ko ganndal e nehdi alaa.;;فلا حياة من دون العلم والتعليم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02074;Classeur1.csv (arabic_pulaar.csv);PUL-0841
+FUC-627;FUC-L11-03;2;45;phrase;;;Kalitee haaldude, hollirde maanaa, e golle moƴƴe;;جودة النطق، وتمثيل المعنى، والأداء الجيد;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02051;Classeur1.csv (arabic_pulaar.csv);PUL-0818
+FUC-628;FUC-L11-03;2;46;phrase;;;On njaaraama Emad, yettoode Alla. Mi jammu.;;أَهْلًا عِماد، الحَمْدُ لِلَّهِ . بِخَيْرٍ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02848;Classeur1.csv (arabic_pulaar.csv);PUL-1623
+FUC-629;FUC-L11-03;2;47;phrase;;;Jaagorgal kisal : Hol ngenndi maa ?;;رجل الأمن: ما جنسيتك؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02870;Classeur1.csv (arabic_pulaar.csv);PUL-1645
+FUC-630;FUC-L11-03;2;48;phrase;;;Waawde yiylaade e heɓde kabaruuji e nofru;;التمكّن من البحث والحصول على المعلومات بسهولةٍ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02094;Classeur1.csv (arabic_pulaar.csv);PUL-0861
+FUC-631;FUC-L11-03;2;49;phrase;;;Anndinde tolno e doole pottital hakkunde sosiyeteeji;;تحديد مُعدّل وقوة المنافسة بين المُنشآت;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02061;Classeur1.csv (arabic_pulaar.csv);PUL-0828
+FUC-632;FUC-L11-03;2;50;phrase;;;Janngude fartaŋŋeeji yeeyde ngam anndude kulhuli garooji;;دراسة الفُرص الخاصة بالتسويق من أجل تحديد التهديدات في المستقبل;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02062;Classeur1.csv (arabic_pulaar.csv);PUL-0829
+FUC-633;FUC-L11-03;2;51;phrase;;;Gardiiɗo kisal: Kadi hol to baaba maa woni?;;رجل الأمن: وأين والدك؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02866;Classeur1.csv (arabic_pulaar.csv);PUL-1641
+FUC-634;FUC-L11-03;2;52;phrase;;;Gardiiɗo kisal: Aɗa siftora tonngoode telefoŋ baaba maa?;;رجل الأمن: هل تتذكر رقم هاتف والدك؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02876;Classeur1.csv (arabic_pulaar.csv);PUL-1651
+FUC-635;FUC-L11-03;2;53;phrase;;;Ustugol njoɓdi kaalis, kam e golle e waktu.;;تقليل التّكلفة الماليّة، بالإضافة للجهد، والوقت;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02096;Classeur1.csv (arabic_pulaar.csv);PUL-0863
+FUC-636;FUC-L11-03;2;54;phrase;;;Baawgol jannginoowo waɗde wiɗto koyɗol ko o yiɗi;;قدرة المدرس على عمل استطلاع بسيط لما يريد;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02042;Classeur1.csv (arabic_pulaar.csv);PUL-0809
+FUC-637;FUC-L11-03;2;55;phrase;;;"""Yiyngo ministeer oo ina waɗi senaareeji tati :";;"""وكانت رؤية الوزارة ثلاثة سيناريوهات:";corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02493;Classeur1.csv (arabic_pulaar.csv);PUL-1267
+FUC-638;FUC-L11-03;2;56;phrase;;;Ɓeydude limoore sarwisaaji e marsandiisuuji e nder luumooji;;رفع عدد الخدمات والسلع في الأسواق;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02162;Classeur1.csv (arabic_pulaar.csv);PUL-0929
+FUC-639;FUC-L11-03;2;57;phrase;;;Cukalel ngel: Mbi'etee-mi ko Shaaker Abdel Gaafur Al-Asyuti;;الطفل: اسمي شاكر عبد الغفور الأسيوطي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02869;Classeur1.csv (arabic_pulaar.csv);PUL-1644
+FUC-640;FUC-L11-03;2;58;phrase;;;Gardiiɗo kisal: Min ngoni ko sara damal tataɓal.;;رجل الأمن: نحن بجانب البوابة رقم ثلاثة.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02882;Classeur1.csv (arabic_pulaar.csv);PUL-1657
+FUC-642;FUC-L11-03;2;59;phrase;;;Janngude ngam mooftude hujjaaji e geɗe dow toɓɓere wootere;;القراءة لجمع البراهين والحقائق لموضوع معين;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02058;Classeur1.csv (arabic_pulaar.csv);PUL-0825
+FUC-643;FUC-L11-03;2;60;phrase;;;Kadi ko mi janngoowo e duɗal jaaɓi haaɗtirde gootal.;;وَأَنَا طَالِبَةٌ فِي نَفْسِ الْجَامِعَةِ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02808;Classeur1.csv (arabic_pulaar.csv);PUL-1583
+FUC-644;FUC-L11-03;2;61;phrase;;;Almuɓɓe: Jam, yurmeende, e barke Alla won e mon.;;الطُّلّابُ : وَعَلَيْكُم السَّلامُ ورَحْمَةُ اللهِ وَبَركَاتُه;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02831;Classeur1.csv (arabic_pulaar.csv);PUL-1606
+FUC-645;FUC-L11-03;2;62;phrase;;;Eɗen ɗaminii doole yeeyirde keertiiɗe e nder nokkuuji yeeyirde;;توقع القوّة الخاصة في البيع ضمن مناطق المبيعات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02063;Classeur1.csv (arabic_pulaar.csv);PUL-0830
+FUC-647;FUC-L11-03;2;63;phrase;;;Ɗee ko natal am e sehilaaɓe am e ɓesngu am.;;هِيَ صُوَرٌ لِي مَعَ أَصْدِقائِي وَأُسْرَتِي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02819;Classeur1.csv (arabic_pulaar.csv);PUL-1594
+FUC-648;FUC-L11-03;2;64;phrase;;;Eey, miɗo jogii miñi am mawɗo e miñi am debbo.;;نَعَمْ لَدَيَّ أَخٌ كَبِيرٌ وَأُخْتٌ صَغِيرَةٌ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02824;Classeur1.csv (arabic_pulaar.csv);PUL-1599
+FUC-649;FUC-L11-03;2;65;phrase;;;Jaagorɗo oo : Min teddiniima e tawtoreede mon, on njaaraama.;;الْمُعَلِّمُ: تَشَرَّفْنَا بِكُمْ، شُكْرًا لَكُمْ.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02841;Classeur1.csv (arabic_pulaar.csv);PUL-1616
+FUC-650;FUC-L11-03;2;66;phrase;;;Jaŋde ina hiisee e geɗe ɓurɗe teeŋtude ɗe neɗɗo faarnotoo.;;يعتبر التعليم من أهمّ الأمور التي يحرص عليها الإنسان;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02073;Classeur1.csv (arabic_pulaar.csv);PUL-0840
+FUC-651;FUC-L11-03;2;67;phrase;;;Eey, ko mi Jordaniijo, ummoriiɗo wuro Ammaan. Kadi aan, Doktoor?;;نَعَمْ، أَنَا أُرْدُنِّيَّةٌ مِنْ مَدِينَةِ عَمَّان. وَأَنْتَ يَا دُكْتُور؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02810;Classeur1.csv (arabic_pulaar.csv);PUL-1585
+FUC-652;FUC-L11-03;2;68;phrase;;;Sifaa 1 : Gargol almudɓe timmungol e nder suudu janngirdu;;السيناريو الأول: حضور الطالبات كاملا داخل الغرفة الصفية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02494;Classeur1.csv (arabic_pulaar.csv);PUL-1268
+FUC-653;FUC-L11-03;2;69;phrase;;;Gardiiɗo kisal : Yaafo mi, seydi Abdul Ghafour. A jabbama.;;رجل الأمن: عفوا سيد عبد الغفور. لا شكر على واجب;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02884;Classeur1.csv (arabic_pulaar.csv);PUL-1659
+FUC-654;FUC-L11-03;2;70;phrase;;;Miin ko mi porfeseer to duɗal jaaɓi haaɗtirde Qatar. Be ma?;;أَنَا أُسْتَاذٌ فِي جَامِعَةِ قَطَر. وَأَنْتِ؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02807;Classeur1.csv (arabic_pulaar.csv);PUL-1582
+FUC-656;FUC-L11-03;2;71;phrase;;;"Ko oo woni yumma am; ko debbo galle, jannguɗo, baawɗo defde.";;وَهَذِهِ أُمِّي هِيَ رَبَّةُ بَيْتٍ، وَهِيَ امْرَأَةٌ مُتَعَلِّمةٌ وَمَاهِرَةٌ فِي الطَّبْخِ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02822;Classeur1.csv (arabic_pulaar.csv);PUL-1597
+FUC-657;FUC-L11-03;2;72;phrase;;;Sosde jikkuuji kesi, tawa ina lomtoo njiimaandi jaŋde e yiɗde binndol.;;تشكيل ميول جديدة متمثلة بالميل إلى القراءة، وحب الكتابة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02054;Classeur1.csv (arabic_pulaar.csv);PUL-0821
+FUC-659;FUC-L11-03;2;73;phrase;;;Woɗɗito sehilaaɓe bonɓe, ɓeydu jokkondirde e banndiraaɓe e yimɓe yiɗɓe janngude.;;الابتعاد عن رُفقاء السّوء، والانخراط بشكلٍ أكبر مع زُملاء الدّراسة، والأشخاص الذّينَ يُحبّونَ التّعلُم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02112;Classeur1.csv (arabic_pulaar.csv);PUL-0879
+FUC-660;FUC-L11-03;2;74;phrase;;;Ƴellitde ngalu ɗemɗe, heɓde kelme kese, e janngude sifaaji ɗemɗe kese.;;تطوير الثروة اللغوية، واكتساب مفردات لغوية، وأساليب لغوية جديدة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02053;Classeur1.csv (arabic_pulaar.csv);PUL-0820
+FUC-661;FUC-L11-03;2;75;phrase;;;Woppude nokku keewɗo toɗɗaaɗo ngam mahngo, e huutoraade ɗum e golle goɗɗe.;;توفير الكثير من المساحات المقررة للبناء، واستغلالها في نشاطات أخرى;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02097;Classeur1.csv (arabic_pulaar.csv);PUL-0864
+FUC-662;FUC-L11-03;2;76;phrase;;;Tomaa: Miin ko mi Tomaa, ko mi almuudo, mi jeyaa ko Farayse;;تُومَاس: أَنَا تُومَاس، أَنَا طالِبٌ، أَنَا مِنْ فَرَنْسَا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02840;Classeur1.csv (arabic_pulaar.csv);PUL-1615
+FUC-663;FUC-L11-03;2;77;phrase;;;Muhammadu: Mbiyetee mi ko Muhammadu, ko mi hiisawal, mi jeyaa ko Malaysi;;مُحَمَّد: اِسْمِي مُحَمَّدٌ، أَنَا مُحاسِبٌ، أَنَا مِنْ مَالِيزيَا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02835;Classeur1.csv (arabic_pulaar.csv);PUL-1610
+FUC-664;FUC-L11-03;2;78;phrase;;;Fatih: Miin mbiyeteemi Fatih, ko mi injenieer, mi ummorii ko leydi Turki.;;فاتِح: اِسْمِي فاتِحٌ، أَنَا مُهَنْدِسٌ، أَنَا مِنْ تُرْكِيَا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02837;Classeur1.csv (arabic_pulaar.csv);PUL-1612
+FUC-665;FUC-L11-03;2;79;phrase;;;Kumar: Miin mbiyeteemi Kumar, ko mi jaayndiyanke, mi ummorii ko leydi Indiya.;;كُومَار: اِسْمِي كُومَار، أنَا صَحَفِيٌّ، أنَا مِنَ الْهِنْدِ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02839;Classeur1.csv (arabic_pulaar.csv);PUL-1614
+FUC-666;FUC-L11-03;2;80;phrase;;;Sarɗiiji keertiiɗi : Ko ɗeen fannuuji janngetee e nder keertinagol mum en tokosol.;;متطلبات التخصص: وهي المواد المقرر تدريسها في تخصصاتهم الفرعية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02047;Classeur1.csv (arabic_pulaar.csv);PUL-0814
 FUC-667;FUC-L12-01;1;1;mot;;;Mboros;;فيروس / وباء / جرثومة;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-12-01;extrait_de_v3_pulaar;vocabulaire_Santé
 FUC-668;FUC-L12-01;1;2;mot;;;Ndiyam;;ماء;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-12-02;extrait_de_v3_pulaar;vocabulaire_Santé
 FUC-669;FUC-L12-01;1;3;mot;;;Leydi;;بلد / أرض;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-12-03;extrait_de_v3_pulaar;vocabulaire_Santé
@@ -673,15 +655,11 @@ FUC-671;FUC-L12-01;1;5;mot;;;Ñawu;;مرض;corpus (non vérifié);A_valider_locu
 FUC-672;FUC-L12-01;1;6;mot;;;Safrirde;;مستشفى / مصحة;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-12-06;extrait_de_v3_pulaar;vocabulaire_Santé
 FUC-673;FUC-L12-01;1;7;verbe;;;Wonde;;الكون / أن يكون;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-12-07;extrait_de_v3_pulaar;vocabulaire_Santé
 FUC-674;FUC-L12-01;1;8;verbe;;;Safirde / Safrude;;العلاج / المعالجة;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-12-08;extrait_de_v3_pulaar;vocabulaire_Santé
-FUC-675;FUC-L12-02;1;1;expression;;;h. (287-288);;ص (287 288);corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03092;Classeur1.csv (arabic_pulaar.csv);PUL-1870
-FUC-676;FUC-L12-02;1;2;expression;;;bani ni;;بالضبط;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02648;Classeur1.csv (arabic_pulaar.csv);PUL-1422
-FUC-677;FUC-L12-02;1;3;expression;;;teskuyaaji les;;الهوامش;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03089;Classeur1.csv (arabic_pulaar.csv);PUL-1867
-FUC-678;FUC-L12-02;1;4;expression;;;A mbali jam;;صباح الخير;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02644;"Classeur1.csv (arabic_pulaar.csv; arabic_hassaniya_pulaar_trilingual.csv)";PUL-1418
-FUC-679;FUC-L12-02;1;5;expression;;;Bimaristan kaawningol ngol!;;البِيمَارسْتان المُدْهِش!;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03081;Classeur1.csv (arabic_pulaar.csv);PUL-1859
+FUC-677;FUC-L12-02;1;1;expression;;;teskuyaaji les;;الهوامش;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03089;Classeur1.csv (arabic_pulaar.csv);PUL-1867
+FUC-678;FUC-L12-02;1;2;expression;;;A mbali jam;;صباح الخير;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02644;"Classeur1.csv (arabic_pulaar.csv; arabic_hassaniya_pulaar_trilingual.csv)";PUL-1418
+FUC-679;FUC-L12-02;1;3;expression;;;Bimaristan kaawningol ngol!;;البِيمَارسْتان المُدْهِش!;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03081;Classeur1.csv (arabic_pulaar.csv);PUL-1859
 FUC-680;FUC-L12-02;2;1;phrase;;;Ko ɗoo woni kabaaru belɗo ko fayti e Corona:;;وهذه بعض الأخبار الجيّدة عن كورونا:;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02386;Classeur1.csv (arabic_pulaar.csv);PUL-1154
-FUC-681;FUC-L12-02;2;2;phrase;;;Jam waali e yurmeende Geno. On njaraama, yiyooɓe, on njaaraama.;;السلام عليكم ورحمة الله. مرحبا بكم مشاهدينا وصباحكم سعيد;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02639;Classeur1.csv (arabic_pulaar.csv);PUL-1413
-FUC-682;FUC-L12-02;2;3;phrase;;;Ƴeew kelle 540-541 deftere nde Ihsan Abbas, defterdu Liban winndi.;;وانظر ص 540 541 من الروض المعطار في خبر الأقطار، بتحقيق إحسان عباس، مكتبة لبنان.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03093;Classeur1.csv (arabic_pulaar.csv);PUL-1871
-FUC-683;FUC-L12-02;2;4;phrase;;;Jokku e ndee yeewtere e nder yeewtere ndee e hello eɓɓoore ndee.;;شاركونا هذا النقاش على البث الحيّ وفي صفحة البرنامج.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02651;Classeur1.csv (arabic_pulaar.csv);PUL-1425
+FUC-683;FUC-L12-02;2;2;phrase;;;Jokku e ndee yeewtere e nder yeewtere ndee e hello eɓɓoore ndee.;;شاركونا هذا النقاش على البث الحيّ وفي صفحة البرنامج.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02651;Classeur1.csv (arabic_pulaar.csv);PUL-1425
 FUC-684;FUC-L13-01;1;1;mot;;;Ñalawma;;يوم / نهار;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-13-01;extrait_de_v3_pulaar;vocabulaire_Voyages
 FUC-685;FUC-L13-01;1;2;mot;;;Keso;;جديد;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-13-02;extrait_de_v3_pulaar;vocabulaire_Voyages
 FUC-686;FUC-L13-01;1;3;mot;;;Luumo;;سوق;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-13-03;extrait_de_v3_pulaar;vocabulaire_Voyages
@@ -728,50 +706,46 @@ FUC-726;FUC-L15-02;1;1;verbe;;;Huutoraade;;استغلال / استخدام;corpu
 FUC-727;FUC-L15-02;1;2;verbe;;;Waɗde;;القيام بـ / فعل;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-15-10;extrait_de_v3_pulaar;vocabulaire_Environnement
 FUC-728;FUC-L15-02;2;1;expression;;;Huutoraade semmbeeji kesi;;استغلال مصادر الطاقة المتجددة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02201;Classeur1.csv (arabic_pulaar.csv);PUL-0968
 FUC-729;FUC-L15-02;2;2;expression;;;Huutoraade otooji jamaa;;استعمال وسائل النقل الجماعي;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02220;Classeur1.csv (arabic_pulaar.csv);PUL-0987
-FUC-730;FUC-L15-02;2;3;expression;;;Rationalisation njaru kuuraa;;ترشيد استهلاك الطاقة الكهربائية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02259;Classeur1.csv (arabic_pulaar.csv);PUL-1026
-FUC-731;FUC-L15-02;2;4;phrase;;;Resndo njamndi no waawirtee;;إعادة تدوير المعادن قدر الإمكان;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02186;Classeur1.csv (arabic_pulaar.csv);PUL-0953
-FUC-732;FUC-L15-02;2;5;phrase;;;kaayitaaji daneeji e daneeji;;الورق الأبيض والملون;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02191;Classeur1.csv (arabic_pulaar.csv);PUL-0958
-FUC-733;FUC-L15-02;2;6;phrase;;;Reende ndiyam e pollugol;;حماية المياه من التلوث;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02291;Classeur1.csv (arabic_pulaar.csv);PUL-1058
-FUC-734;FUC-L15-02;2;7;phrase;;;Resndo kaayitaaji e karton;;إعادة تدوير الورق والكرتون المقوى;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02243;Classeur1.csv (arabic_pulaar.csv);PUL-1010
-FUC-735;FUC-L15-02;2;8;phrase;;;Lootgol otooji e kammu;;غسيل السيارات والشاحنات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02285;Classeur1.csv (arabic_pulaar.csv);PUL-1052
-FUC-736;FUC-L15-02;2;9;phrase;;;Jaayndeeji, jaayɗe, e cataluuji;;المجلات والجرائد والكتالوجات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02307;Classeur1.csv (arabic_pulaar.csv);PUL-1074
-FUC-737;FUC-L15-02;2;10;phrase;;;Sosde reseŋuuji e parkeeji;;إنشاء المحميات والحدائق;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02219;Classeur1.csv (arabic_pulaar.csv);PUL-0986
-FUC-738;FUC-L15-02;2;11;phrase;;;leɗɗe ɓutte haa abada;;الأشجار دائمة الخضرة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02282;Classeur1.csv (arabic_pulaar.csv);PUL-1049
-FUC-739;FUC-L15-02;2;12;phrase;;;Huutoroo kaɓirɗe baawɗe huutoraade semmbe;;استعمال أجهزة موفرة للطاقة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02221;Classeur1.csv (arabic_pulaar.csv);PUL-0988
-FUC-740;FUC-L15-02;2;13;phrase;;;Reende nokkuuji ɗii e pollugol;;الحفاظ على البيئة من التلوث;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02239;Classeur1.csv (arabic_pulaar.csv);PUL-1006
-FUC-741;FUC-L15-02;2;14;phrase;;;Eɓɓaaɗe mahngo e njuɓɓudi beton;;مشاريع البناء وخلط الخرسانة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02323;Classeur1.csv (arabic_pulaar.csv);PUL-1091
-FUC-742;FUC-L15-02;2;15;phrase;;;Defte jogiiɗe mbaydi ɓuuɓndi, softundi;;الكتب المُحاطة بغلاف رقيق ولين;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02196;Classeur1.csv (arabic_pulaar.csv);PUL-0963
-FUC-743;FUC-L15-02;2;16;phrase;;;Aawde leɗɗe ɗe yooro haɗata;;زراعة النباتات المقاومة للجفاف;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02250;Classeur1.csv (arabic_pulaar.csv);PUL-1017
-FUC-744;FUC-L15-02;2;17;phrase;;;Semmbe ɓuuɓol ummoriiɗo e ɓuuɓol lewru;;طاقة المد والجزر الناتجة من جاذبية القمر;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02236;Classeur1.csv (arabic_pulaar.csv);PUL-1003
-FUC-745;FUC-L15-02;2;18;phrase;;;Reende golle miniraaje ɗe ngonaa nuunɗuɗe;;الابتعاد عن عمليات التعدين الجائرة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02170;Classeur1.csv (arabic_pulaar.csv);PUL-0937
-FUC-746;FUC-L15-02;2;19;phrase;;;Uddude mboros tooke njamndi e laabi potɗi;;التخلص من النفايات المعدنية السامة بالطرق الصحيحة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02232;Classeur1.csv (arabic_pulaar.csv);PUL-0999
-FUC-747;FUC-L15-02;2;20;phrase;;;Ina wallita e ustude teddeendi ɓanndu ɓurtundi;;يساعد على فقدان الوزن الزائد في الجسم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02316;Classeur1.csv (arabic_pulaar.csv);PUL-1084
-FUC-748;FUC-L15-02;2;21;phrase;;;Deental huunde e nguurndam e dow Leydi;;استقرار المادة العضوية على الأرض;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02225;Classeur1.csv (arabic_pulaar.csv);PUL-0992
-FUC-749;FUC-L15-02;2;22;phrase;;;Ustugol mborosaaji mooftaaɗi e nder nokkuuji mborosaaji;;التقليل من حجم النفايات المتجّمعة في مكبّات النفايات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02320;Classeur1.csv (arabic_pulaar.csv);PUL-1088
-FUC-750;FUC-L15-02;2;23;phrase;;;Ina wallita leɗɗe waasde nguleeki e nder ɓuuɓri.;;يساعد على فقدان حرارة النباتات من خلال عملية النتح;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02303;Classeur1.csv (arabic_pulaar.csv);PUL-1070
-FUC-751;FUC-L15-02;2;24;phrase;;;Wallude semmbinde leydi e waawde haɓaade waylooji pH;;المساعدة على تماسك التربة وقدرتها على مقاومة التغيّر في درجة الحموضة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02248;Classeur1.csv (arabic_pulaar.csv);PUL-1015
-FUC-752;FUC-L15-02;2;25;phrase;;;Waɗde yah-ngartaa juutɗo e yahde walla e werlaaji;;قضاء الرحلات القصيرة مشياً أو على الدراجة الهوائية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02178;Classeur1.csv (arabic_pulaar.csv);PUL-0945
-FUC-753;FUC-L15-02;2;26;phrase;;;Sosde walla moƴƴinde nokkuuji ɓuuɓɗi e nokkuuji laddeeji;;إنشاء أو تجديد الأراضي الرطبة والمحميّات البرية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02193;Classeur1.csv (arabic_pulaar.csv);PUL-0960
-FUC-754;FUC-L15-02;2;27;phrase;;;Accu leɗɗe maayɗe ngam ɓuuɓde e nder leydi.;;ترك الأشجار الميتة لتتحلل بشكل طبيعي في التربة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02198;Classeur1.csv (arabic_pulaar.csv);PUL-0965
-FUC-755;FUC-L15-02;2;28;phrase;;;Recycling palastik, gilaas, e njamndi ina waawi geɗe;;إعادة تدوير المنتجات البلاستيكية، والزجاجية، والعلب المعدنية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02212;Classeur1.csv (arabic_pulaar.csv);PUL-0979
-FUC-756;FUC-L15-02;2;29;phrase;;;Rajonaade njaru ndiyam e reende ɗum e pollugol;;ترشيد استهلاك الماء، وحمياته من التلوث;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02223;Classeur1.csv (arabic_pulaar.csv);PUL-0990
-FUC-757;FUC-L15-02;2;30;phrase;;;Buubi niɓɓi, cakkitiiɗi, ina njillondiri e leɗɗe taƴeeɗe;;شجيرات مظلمة ومتفرقة تتخللها أشجار مقطعة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02179;Classeur1.csv (arabic_pulaar.csv);PUL-0946
-FUC-758;FUC-L15-02;2;31;phrase;;;Suɓaade ngalu duumotoongu e ustude coodguuli geɗe palastik;;اختيار الموارد المُستدامة، والتقليل من شراء المواد البلاستيكية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02255;Classeur1.csv (arabic_pulaar.csv);PUL-1022
-FUC-759;FUC-L15-02;2;32;phrase;;;Waɗde ballal e fawaade e laɓɓinde nokkuuji e renndo;;التطوع بهدف تنظيف الأوساط البيئية والمجتمعية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02284;Classeur1.csv (arabic_pulaar.csv);PUL-1051
-FUC-760;FUC-L15-02;2;33;phrase;;;Leydi : Ina waɗi miniraaji e sifaaji keewɗi goɗɗi;;الأرض: تحتوي المعادن والكثير من أنواع الموارد الطبيعية الأخرى;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02308;Classeur1.csv (arabic_pulaar.csv);PUL-1075
-FUC-761;FUC-L15-02;2;34;phrase;;;Ustugol mborosaaji mawɗi ngam reende leydi ndii e mborosaaji;;التقليل من عمليات قطع الأشجار على مساحات كبيرة حفاظاً على التربة من التآكل;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02298;Classeur1.csv (arabic_pulaar.csv);PUL-1065
-FUC-762;FUC-L15-02;2;35;phrase;;;Semmbe nguleeki leydi ummoriiɗo e jogaade nguleeki les leydi;;الطاقة الحرارية الجوفية الناتجة من احتباس الحرارة تحت سطح الأرض;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02312;Classeur1.csv (arabic_pulaar.csv);PUL-1080
-FUC-763;FUC-L15-02;2;36;phrase;;;Reende golle njulaagu ɓurtuɗe, baɗɗe batte bonɗe e leydi.;;عدم اتباع أسلوب الحصاد الجائر، والذي يؤثر سلباً على التربة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02218;Classeur1.csv (arabic_pulaar.csv);PUL-0985
-FUC-764;FUC-L15-02;2;37;phrase;;;Reento-ɗee aawde mbaydi ngootiri e nokku gooto laabi keewɗi;;عدم تكرار زراعة نفس نوع المحصول بنفس المكان;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02209;Classeur1.csv (arabic_pulaar.csv);PUL-0976
-FUC-765;FUC-L15-02;2;38;phrase;;;Sosde parkeeji e nokkuuji laddeeji ballooji hisnude kullon tokoson;;إنشاء الحدائق والمحميات البرية التي تساعد على الحفاظ على أنواع الحيوانات ذات الأقلية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02319;Classeur1.csv (arabic_pulaar.csv);PUL-1087
-FUC-766;FUC-L15-02;2;39;phrase;;;Hokkude nokku mo moƴƴi ngam waɗde mbayliigu katyon nder leydi;;توفير بيئة مناسبة لعمليات تبادل الأيونات الموجبة داخل التربة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02247;Classeur1.csv (arabic_pulaar.csv);PUL-1014
-FUC-767;FUC-L15-02;2;40;phrase;;;Kuutoragol maggol no ndiyam coofɗam e nder gollorɗe peewnugol semmbe;;استخدامها كمياه تبريد في محطات توليد الكهرباء;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02281;Classeur1.csv (arabic_pulaar.csv);PUL-1048
-FUC-768;FUC-L15-02;2;41;phrase;;;"Ndiyam ina ɓuuɓna gite; so gite njoorii waawataa yiyde laaɓndal.";;يحافظ الماء على ترطيب العينين، ففي حال كانت العينين جافتين لا يمكن الرؤية بوضوح;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02215;Classeur1.csv (arabic_pulaar.csv);PUL-0982
-FUC-769;FUC-L15-02;2;42;phrase;;;Feccere mawnde e ndee ndiyam ina tawee e ƴiye e ƴiiƴam.;;كما تتركز نسبة كبيرة من هذه المياه في العضلات والدم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02183;Classeur1.csv (arabic_pulaar.csv);PUL-0950
-FUC-770;FUC-L15-02;2;43;phrase;;;Hisnude tago, haa arti noon e laddeeji, leɗɗe, e leɗɗe goɗɗe.;;الحفاظ على الطبيعة من غابات وأشجار وغيرها;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02222;Classeur1.csv (arabic_pulaar.csv);PUL-0989
-FUC-771;FUC-L15-02;2;44;phrase;;;Ina haɗa ɓanndu neɗɗo ustaade ndiyam, ɗum noon ina usta jikkuuji ɓuuɓɗi.;;يمنع إصابة جسم الإنسان بالجفاف مما يقلل شعور الإنسان بالتعب;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02217;Classeur1.csv (arabic_pulaar.csv);PUL-0984
-FUC-772;FUC-L15-02;2;45;phrase;;;Ɓeydagol yimɓe e Leydi, ɗum woni ɓeydagol keeweendi sabaabu gadano peeñgol mbuuɗu.;;زيادة أعداد السكان على كوكب الأرض، أيّ زيادة أعداد المُسبّب الأساسي في إيجاد النفايات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02287;Classeur1.csv (arabic_pulaar.csv);PUL-1054
-FUC-773;FUC-L15-02;2;46;phrase;;;Huutoraade lampaaji baawɗi huutoraade semmbe, ɗum noon ina usta gaasuuji gaddooji seer.;;استخدام المصابيح الموفّرة للطاقة، والتي بدورها تقلل من انبعاثات غازات الاحتباس الحراري;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02322;Classeur1.csv (arabic_pulaar.csv);PUL-1090
+FUC-731;FUC-L15-02;2;3;phrase;;;Resndo njamndi no waawirtee;;إعادة تدوير المعادن قدر الإمكان;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02186;Classeur1.csv (arabic_pulaar.csv);PUL-0953
+FUC-732;FUC-L15-02;2;4;phrase;;;kaayitaaji daneeji e daneeji;;الورق الأبيض والملون;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02191;Classeur1.csv (arabic_pulaar.csv);PUL-0958
+FUC-733;FUC-L15-02;2;5;phrase;;;Reende ndiyam e pollugol;;حماية المياه من التلوث;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02291;Classeur1.csv (arabic_pulaar.csv);PUL-1058
+FUC-734;FUC-L15-02;2;6;phrase;;;Resndo kaayitaaji e karton;;إعادة تدوير الورق والكرتون المقوى;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02243;Classeur1.csv (arabic_pulaar.csv);PUL-1010
+FUC-735;FUC-L15-02;2;7;phrase;;;Lootgol otooji e kammu;;غسيل السيارات والشاحنات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02285;Classeur1.csv (arabic_pulaar.csv);PUL-1052
+FUC-736;FUC-L15-02;2;8;phrase;;;Jaayndeeji, jaayɗe, e cataluuji;;المجلات والجرائد والكتالوجات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02307;Classeur1.csv (arabic_pulaar.csv);PUL-1074
+FUC-737;FUC-L15-02;2;9;phrase;;;Sosde reseŋuuji e parkeeji;;إنشاء المحميات والحدائق;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02219;Classeur1.csv (arabic_pulaar.csv);PUL-0986
+FUC-738;FUC-L15-02;2;10;phrase;;;leɗɗe ɓutte haa abada;;الأشجار دائمة الخضرة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02282;Classeur1.csv (arabic_pulaar.csv);PUL-1049
+FUC-739;FUC-L15-02;2;11;phrase;;;Huutoroo kaɓirɗe baawɗe huutoraade semmbe;;استعمال أجهزة موفرة للطاقة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02221;Classeur1.csv (arabic_pulaar.csv);PUL-0988
+FUC-740;FUC-L15-02;2;12;phrase;;;Reende nokkuuji ɗii e pollugol;;الحفاظ على البيئة من التلوث;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02239;Classeur1.csv (arabic_pulaar.csv);PUL-1006
+FUC-741;FUC-L15-02;2;13;phrase;;;Eɓɓaaɗe mahngo e njuɓɓudi beton;;مشاريع البناء وخلط الخرسانة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02323;Classeur1.csv (arabic_pulaar.csv);PUL-1091
+FUC-742;FUC-L15-02;2;14;phrase;;;Defte jogiiɗe mbaydi ɓuuɓndi, softundi;;الكتب المُحاطة بغلاف رقيق ولين;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02196;Classeur1.csv (arabic_pulaar.csv);PUL-0963
+FUC-743;FUC-L15-02;2;15;phrase;;;Aawde leɗɗe ɗe yooro haɗata;;زراعة النباتات المقاومة للجفاف;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02250;Classeur1.csv (arabic_pulaar.csv);PUL-1017
+FUC-744;FUC-L15-02;2;16;phrase;;;Semmbe ɓuuɓol ummoriiɗo e ɓuuɓol lewru;;طاقة المد والجزر الناتجة من جاذبية القمر;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02236;Classeur1.csv (arabic_pulaar.csv);PUL-1003
+FUC-745;FUC-L15-02;2;17;phrase;;;Reende golle miniraaje ɗe ngonaa nuunɗuɗe;;الابتعاد عن عمليات التعدين الجائرة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02170;Classeur1.csv (arabic_pulaar.csv);PUL-0937
+FUC-746;FUC-L15-02;2;18;phrase;;;Uddude mboros tooke njamndi e laabi potɗi;;التخلص من النفايات المعدنية السامة بالطرق الصحيحة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02232;Classeur1.csv (arabic_pulaar.csv);PUL-0999
+FUC-747;FUC-L15-02;2;19;phrase;;;Ina wallita e ustude teddeendi ɓanndu ɓurtundi;;يساعد على فقدان الوزن الزائد في الجسم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02316;Classeur1.csv (arabic_pulaar.csv);PUL-1084
+FUC-748;FUC-L15-02;2;20;phrase;;;Deental huunde e nguurndam e dow Leydi;;استقرار المادة العضوية على الأرض;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02225;Classeur1.csv (arabic_pulaar.csv);PUL-0992
+FUC-749;FUC-L15-02;2;21;phrase;;;Ustugol mborosaaji mooftaaɗi e nder nokkuuji mborosaaji;;التقليل من حجم النفايات المتجّمعة في مكبّات النفايات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02320;Classeur1.csv (arabic_pulaar.csv);PUL-1088
+FUC-750;FUC-L15-02;2;22;phrase;;;Ina wallita leɗɗe waasde nguleeki e nder ɓuuɓri.;;يساعد على فقدان حرارة النباتات من خلال عملية النتح;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02303;Classeur1.csv (arabic_pulaar.csv);PUL-1070
+FUC-751;FUC-L15-02;2;23;phrase;;;Wallude semmbinde leydi e waawde haɓaade waylooji pH;;المساعدة على تماسك التربة وقدرتها على مقاومة التغيّر في درجة الحموضة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02248;Classeur1.csv (arabic_pulaar.csv);PUL-1015
+FUC-752;FUC-L15-02;2;24;phrase;;;Waɗde yah-ngartaa juutɗo e yahde walla e werlaaji;;قضاء الرحلات القصيرة مشياً أو على الدراجة الهوائية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02178;Classeur1.csv (arabic_pulaar.csv);PUL-0945
+FUC-753;FUC-L15-02;2;25;phrase;;;Sosde walla moƴƴinde nokkuuji ɓuuɓɗi e nokkuuji laddeeji;;إنشاء أو تجديد الأراضي الرطبة والمحميّات البرية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02193;Classeur1.csv (arabic_pulaar.csv);PUL-0960
+FUC-754;FUC-L15-02;2;26;phrase;;;Accu leɗɗe maayɗe ngam ɓuuɓde e nder leydi.;;ترك الأشجار الميتة لتتحلل بشكل طبيعي في التربة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02198;Classeur1.csv (arabic_pulaar.csv);PUL-0965
+FUC-757;FUC-L15-02;2;27;phrase;;;Buubi niɓɓi, cakkitiiɗi, ina njillondiri e leɗɗe taƴeeɗe;;شجيرات مظلمة ومتفرقة تتخللها أشجار مقطعة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02179;Classeur1.csv (arabic_pulaar.csv);PUL-0946
+FUC-758;FUC-L15-02;2;28;phrase;;;Suɓaade ngalu duumotoongu e ustude coodguuli geɗe palastik;;اختيار الموارد المُستدامة، والتقليل من شراء المواد البلاستيكية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02255;Classeur1.csv (arabic_pulaar.csv);PUL-1022
+FUC-759;FUC-L15-02;2;29;phrase;;;Waɗde ballal e fawaade e laɓɓinde nokkuuji e renndo;;التطوع بهدف تنظيف الأوساط البيئية والمجتمعية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02284;Classeur1.csv (arabic_pulaar.csv);PUL-1051
+FUC-760;FUC-L15-02;2;30;phrase;;;Leydi : Ina waɗi miniraaji e sifaaji keewɗi goɗɗi;;الأرض: تحتوي المعادن والكثير من أنواع الموارد الطبيعية الأخرى;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02308;Classeur1.csv (arabic_pulaar.csv);PUL-1075
+FUC-761;FUC-L15-02;2;31;phrase;;;Ustugol mborosaaji mawɗi ngam reende leydi ndii e mborosaaji;;التقليل من عمليات قطع الأشجار على مساحات كبيرة حفاظاً على التربة من التآكل;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02298;Classeur1.csv (arabic_pulaar.csv);PUL-1065
+FUC-762;FUC-L15-02;2;32;phrase;;;Semmbe nguleeki leydi ummoriiɗo e jogaade nguleeki les leydi;;الطاقة الحرارية الجوفية الناتجة من احتباس الحرارة تحت سطح الأرض;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02312;Classeur1.csv (arabic_pulaar.csv);PUL-1080
+FUC-763;FUC-L15-02;2;33;phrase;;;Reende golle njulaagu ɓurtuɗe, baɗɗe batte bonɗe e leydi.;;عدم اتباع أسلوب الحصاد الجائر، والذي يؤثر سلباً على التربة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02218;Classeur1.csv (arabic_pulaar.csv);PUL-0985
+FUC-764;FUC-L15-02;2;34;phrase;;;Reento-ɗee aawde mbaydi ngootiri e nokku gooto laabi keewɗi;;عدم تكرار زراعة نفس نوع المحصول بنفس المكان;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02209;Classeur1.csv (arabic_pulaar.csv);PUL-0976
+FUC-765;FUC-L15-02;2;35;phrase;;;Sosde parkeeji e nokkuuji laddeeji ballooji hisnude kullon tokoson;;إنشاء الحدائق والمحميات البرية التي تساعد على الحفاظ على أنواع الحيوانات ذات الأقلية;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02319;Classeur1.csv (arabic_pulaar.csv);PUL-1087
+FUC-767;FUC-L15-02;2;36;phrase;;;Kuutoragol maggol no ndiyam coofɗam e nder gollorɗe peewnugol semmbe;;استخدامها كمياه تبريد في محطات توليد الكهرباء;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02281;Classeur1.csv (arabic_pulaar.csv);PUL-1048
+FUC-768;FUC-L15-02;2;37;phrase;;;"Ndiyam ina ɓuuɓna gite; so gite njoorii waawataa yiyde laaɓndal.";;يحافظ الماء على ترطيب العينين، ففي حال كانت العينين جافتين لا يمكن الرؤية بوضوح;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02215;Classeur1.csv (arabic_pulaar.csv);PUL-0982
+FUC-769;FUC-L15-02;2;38;phrase;;;Feccere mawnde e ndee ndiyam ina tawee e ƴiye e ƴiiƴam.;;كما تتركز نسبة كبيرة من هذه المياه في العضلات والدم;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02183;Classeur1.csv (arabic_pulaar.csv);PUL-0950
+FUC-770;FUC-L15-02;2;39;phrase;;;Hisnude tago, haa arti noon e laddeeji, leɗɗe, e leɗɗe goɗɗe.;;الحفاظ على الطبيعة من غابات وأشجار وغيرها;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02222;Classeur1.csv (arabic_pulaar.csv);PUL-0989
+FUC-771;FUC-L15-02;2;40;phrase;;;Ina haɗa ɓanndu neɗɗo ustaade ndiyam, ɗum noon ina usta jikkuuji ɓuuɓɗi.;;يمنع إصابة جسم الإنسان بالجفاف مما يقلل شعور الإنسان بالتعب;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02217;Classeur1.csv (arabic_pulaar.csv);PUL-0984
+FUC-772;FUC-L15-02;2;41;phrase;;;Ɓeydagol yimɓe e Leydi, ɗum woni ɓeydagol keeweendi sabaabu gadano peeñgol mbuuɗu.;;زيادة أعداد السكان على كوكب الأرض، أيّ زيادة أعداد المُسبّب الأساسي في إيجاد النفايات;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02287;Classeur1.csv (arabic_pulaar.csv);PUL-1054
+FUC-773;FUC-L15-02;2;42;phrase;;;Huutoraade lampaaji baawɗi huutoraade semmbe, ɗum noon ina usta gaasuuji gaddooji seer.;;استخدام المصابيح الموفّرة للطاقة، والتي بدورها تقلل من انبعاثات غازات الاحتباس الحراري;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02322;Classeur1.csv (arabic_pulaar.csv);PUL-1090
 FUC-774;FUC-L16-01;1;1;mot;;;Lewru;;شهر / هلال;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-16-01;extrait_de_v3_pulaar;vocabulaire_Religion
 FUC-775;FUC-L16-01;1;2;mot;;;Juulde;;عيد / صلاة;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-16-02;extrait_de_v3_pulaar;vocabulaire_Religion
 FUC-776;FUC-L16-01;1;3;mot;;;Koorka;;صيام / رمضان;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-16-03;extrait_de_v3_pulaar;vocabulaire_Religion
@@ -801,17 +775,12 @@ FUC-799;FUC-L18-01;1;4;mot;;;Karallaagal;;تكنولوجيا / تقنية;corpus
 FUC-800;FUC-L18-01;1;5;mot;;;Makko;;له / لها / ـه;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-18-05;extrait_de_v3_pulaar;vocabulaire_Technologie et innovation
 FUC-801;FUC-L18-01;1;6;verbe;;;Waɗde / Waɗii;;فعل / أنجز;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-18-06;extrait_de_v3_pulaar;vocabulaire_Technologie et innovation
 FUC-802;FUC-L18-01;1;7;verbe;;;Huutoraade;;استخدام / استعمال;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-18-07;extrait_de_v3_pulaar;vocabulaire_Technologie et innovation
-FUC-803;FUC-L18-01;1;8;expression;;;Amina Mohammadu;;أمينة محمد;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02919;Classeur1.csv (arabic_pulaar.csv);PUL-1696
 FUC-804;FUC-L18-01;2;1;phrase;;;Ɗum ko njamndi mboɗeeri.;;هذا مصنوع من النحاس.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03045;Classeur1.csv (arabic_pulaar.csv);PUL-1823
-FUC-805;FUC-L18-02;1;1;expression;;;Nour Diwoowo;;نور شاكر;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02927;Classeur1.csv (arabic_pulaar.csv);PUL-1704
-FUC-806;FUC-L18-02;1;2;expression;;;Ilhan Omar;;إلهان عمر;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02931;Classeur1.csv (arabic_pulaar.csv);PUL-1708
-FUC-807;FUC-L18-02;1;3;expression;;;Reda Al Tabuuli;;رضا الطبولى;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02923;Classeur1.csv (arabic_pulaar.csv);PUL-1700
 FUC-808;FUC-L18-02;2;1;phrase;;;Mbele ndiyam ɗam ina moƴƴi?;;الماء مناسب؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03048;Classeur1.csv (arabic_pulaar.csv);PUL-1826
 FUC-809;FUC-L18-02;2;2;phrase;;;Woɗɓe ina gasa tawa ko gilaasi.;;لا بد أن غيره قد صنع من الزجاج;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03046;Classeur1.csv (arabic_pulaar.csv);PUL-1824
 FUC-810;FUC-L18-02;2;3;phrase;;;Aɗa waawi ndaarde ko heddii e filmo oo ɗoo.;;يمكنكم متابعة بقية الفيلم من هنا;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03054;Classeur1.csv (arabic_pulaar.csv);PUL-1832
-FUC-811;FUC-L18-02;2;4;phrase;;;Hol ko woni so en kuutoriima won e ƴiye roose?;;ماذا لو استخدمنا بعض وريقات الورد؟;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03050;Classeur1.csv (arabic_pulaar.csv);PUL-1828
-FUC-812;FUC-L18-02;2;5;phrase;;;O maayi o acciri en deftere nde maayataa haa abada.;;مات وترك لنا كتابا لا يموت .;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03158;Classeur1.csv (arabic_pulaar.csv);PUL-1936
-FUC-813;FUC-L18-02;2;6;phrase;;;E dow laylayti defte aarabeeɓe ina tawee nguurndam yimɓe mawɓe mawɓe.;;على رفوف المكتبات العربية تستلقي سِيَرٌ عظيمة لأشخاص عظام;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03010;Classeur1.csv (arabic_pulaar.csv);PUL-1788
+FUC-812;FUC-L18-02;2;4;phrase;;;O maayi o acciri en deftere nde maayataa haa abada.;;مات وترك لنا كتابا لا يموت .;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03158;Classeur1.csv (arabic_pulaar.csv);PUL-1936
+FUC-813;FUC-L18-02;2;5;phrase;;;E dow laylayti defte aarabeeɓe ina tawee nguurndam yimɓe mawɓe mawɓe.;;على رفوف المكتبات العربية تستلقي سِيَرٌ عظيمة لأشخاص عظام;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-03010;Classeur1.csv (arabic_pulaar.csv);PUL-1788
 FUC-814;FUC-L19-01;1;1;mot;;;Moritani;;موريتانيا;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-19-01;extrait_de_v3_pulaar;vocabulaire_Contexte mauritanien
 FUC-815;FUC-L19-01;1;2;mot;;;Kaalis;;عملة / مال;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-19-02;extrait_de_v3_pulaar;vocabulaire_Contexte mauritanien
 FUC-816;FUC-L19-01;1;3;mot;;;Faggudu;;اقتصاد;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-19-03;extrait_de_v3_pulaar;vocabulaire_Contexte mauritanien
