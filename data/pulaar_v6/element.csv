@@ -1,6 +1,6 @@
 ﻿code;lecon_code;etape;ordre;type_contenu;dialogue_num;locuteur;texte_pulaar;prononciation_arabe;texte_arabe;origine_arabe;statut_validation;id_v5;source_file;source_ref
 FUC-001;FUC-L01-01;1;1;expression;;;Jam ñalli;جام نيالّي;طاب نهاركم;document ENS;source_ENS_a_relire;ENS-FUC-01-01;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
-FUC-002;FUC-L01-01;1;2;expression;;;Jam waali;جام ووالِ;طاب مساؤكم;document ENS;source_ENS_a_relire;ENS-FUC-01-02;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
+FUC-002;FUC-L01-01;1;2;expression;;;Jam waali;جام ووالِ;طاب صباحكم / صباح الخير;document ENS;corrige_fuuta_tooro;ENS-FUC-01-02;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
 FUC-003;FUC-L01-01;1;3;expression;;;No mbaddaa?;نو مباذّا؟;كيف حالك؟;document ENS;source_ENS_a_relire;ENS-FUC-01-03;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
 FUC-004;FUC-L01-01;1;4;expression;;;Jam tan;جام تان;بخير فقط;document ENS;source_ENS_a_relire;ENS-FUC-01-04;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
 FUC-005;FUC-L01-01;1;5;expression;;;Tana alaa?;تانا ألا؟;لا بأس؟;document ENS;source_ENS_a_relire;ENS-FUC-01-05;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
@@ -9,7 +9,7 @@ FUC-007;FUC-L01-01;1;7;mot;;;Mbebe;مبيبي;تفضل / عفواً;document ENS
 FUC-008;FUC-L01-01;1;8;expression;;;Bismilla;بسم الله;ابدأ / تفضل;document ENS;source_ENS_a_relire;ENS-FUC-01-08;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_1
 FUC-009;FUC-L01-01;2;1;phrase;;;Bismilla, ñaamde.;;بسم الله، كُل;document ENS;source_ENS_a_relire;PHR-FUC-00011;جمل_بسيطة_من_بولار.docx;phrase 11
 FUC-010;FUC-L01-01;2;2;phrase;;;Jam ñalli Baaba.;;طاب نهارك يا أبي;document ENS;source_ENS_a_relire;PHR-FUC-00001;جمل_بسيطة_من_بولار.docx;phrase 1
-FUC-011;FUC-L01-01;2;3;phrase;;;Jam waali Neene.;;طاب مساؤك يا أمي;document ENS;source_ENS_a_relire;PHR-FUC-00002;جمل_بسيطة_من_بولار.docx;phrase 2
+FUC-011;FUC-L01-01;2;3;phrase;;;Jam waali Neene.;;طاب صباحك يا أمي;document ENS;corrige_fuuta_tooro;PHR-FUC-00002;جمل_بسيطة_من_بولار.docx;phrase 2
 FUC-012;FUC-L01-01;2;4;phrase;;;A jaraama sanne.;;شكراً لك كثيراً;document ENS;source_ENS_a_relire;PHR-FUC-00023;جمل_بسيطة_من_بولار.docx;phrase 23
 FUC-013;FUC-L01-01;2;5;phrase;;;No mbaddaa mawnam?;;كيف حالك يا أخي الأكبر؟;document ENS;source_ENS_a_relire;PHR-FUC-00003;جمل_بسيطة_من_بولار.docx;phrase 3
 FUC-014;FUC-L01-01;2;6;phrase;;;No mbaddaa jooni?;;كيف حالك الآن؟;document ENS;source_ENS_a_relire;PHR-FUC-00022;جمل_بسيطة_من_بولار.docx;phrase 22
@@ -64,7 +64,7 @@ FUC-062;FUC-L01-05;1;5;verbe;;;Andi;;يعرف / أعرف;corpus (non vérifié);
 FUC-063;FUC-L01-05;1;6;verbe;;;Wallu;;يعين / أعِن;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-01-24;extrait_de_v3_pulaar;vocabulaire_Salutations et présentations
 FUC-064;FUC-L01-05;1;7;verbe;;;Iwi;;أتى من / من أصل;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-01-25;extrait_de_v3_pulaar;vocabulaire_Salutations et présentations
 FUC-065;FUC-L01-05;1;8;verbe;;;Ngennditoy;;نلتقي;corpus (non vérifié);A_valider_locuteur_natif;VOC-FUC-01-26;extrait_de_v3_pulaar;vocabulaire_Salutations et présentations
-FUC-066;FUC-L01-05;3;1;replique_dialogue;1;A;Jam waali!;جَمْ وَالِي!;السلام عليكم (تحية الصباح/المساء)!;document ENS;corrige_fuuta_tooro;PHR-FUC-00201;محادثات_بولار.docx;dialogue 1, réplique 1
+FUC-066;FUC-L01-05;3;1;replique_dialogue;1;A;Jam waali!;جَمْ وَالِي!;السلام عليكم (تحية الصباح)!;document ENS;corrige_fuuta_tooro;PHR-FUC-00201;محادثات_بولار.docx;dialogue 1, réplique 1
 FUC-067;FUC-L01-05;3;2;replique_dialogue;1;B;Jam waali, no mbaddaa?;جَمْ وَالِي، نُو مْبَذَّا؟;وعليكم السلام، كيف حالك؟;document ENS;corrige_fuuta_tooro;PHR-FUC-00202;محادثات_بولار.docx;dialogue 1, réplique 2
 FUC-068;FUC-L01-05;3;3;replique_dialogue;1;A;Hol yettoode maa?;هُولْ يِتُّودِي مَا؟;ما اسم عائلتك (كنتيتك)؟;document ENS;corrige_fuuta_tooro;PHR-FUC-00203;محادثات_بولار.docx;dialogue 1, réplique 3
 FUC-069;FUC-L01-05;3;4;replique_dialogue;1;B;Yetto-de am ko [Ba].;يِتُّو-دِي أَمْ كُو [بَا].;كنيتي هي [با].;document ENS;source_ENS_a_relire;PHR-FUC-00204;محادثات_بولار.docx;dialogue 1, réplique 4
@@ -122,7 +122,7 @@ FUC-120;FUC-L02-03;2;12;phrase;;;Mi yi'i gorko wootere.;;رأيت رجلاً م�
 FUC-121;FUC-L02-03;2;13;phrase;;;Seedage tan mi yidi.;;أريد قليلاً فقط;document ENS;source_ENS_a_relire;PHR-FUC-00030;جمل_بسيطة_من_بولار.docx;phrase 30
 FUC-122;FUC-L02-03;2;14;phrase;;;Mi yidi ñaamde seedage.;;أريد الأكل قليلاً;document ENS;source_ENS_a_relire;PHR-FUC-00037;جمل_بسيطة_من_بولار.docx;phrase 37
 FUC-123;FUC-L02-03;3;1;replique_dialogue;6;A;Addu go'o e ɗiɗi.;أَدُّو غُؤُو إِي ضِضِي.;أحضر واحداً واثنين.;document ENS;source_ENS_a_relire;PHR-FUC-00213;محادثات_بولار.docx;dialogue 6, réplique 13
-FUC-124;FUC-L02-03;3;2;replique_dialogue;6;B;Am tati, ɗum heewi.;أَمْ تَتِي، ضُومْ هِيـوِي.;خذ ثلاثة، هذا كثير.;document ENS;source_ENS_a_relire;PHR-FUC-00214;محادثات_بولار.docx;dialogue 6, réplique 14
+FUC-124;FUC-L02-03;3;2;replique_dialogue;6;B;Naam tati, ɗum heewi.;نَامْ تَتِي، ضُومْ هِيـوِي.;خذ ثلاثة، هذا كثير.;document ENS;corrige_fuuta_tooro;PHR-FUC-00214;محادثات_بولار.docx;dialogue 6, réplique 14
 FUC-125;FUC-L03-01;1;1;verbe;;;Arde;أردي;المجيء;document ENS;source_ENS_a_relire;ENS-FUC-03-01;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
 FUC-126;FUC-L03-01;1;2;verbe;;;Yahde;يهدو;الذهاب;document ENS;source_ENS_a_relire;ENS-FUC-03-02;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
 FUC-127;FUC-L03-01;1;3;verbe;;;Ñaamde;نيامدو;الأكل;document ENS;source_ENS_a_relire;ENS-FUC-03-03;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_3
@@ -181,11 +181,11 @@ FUC-179;FUC-L03-04;2;12;phrase;;;Mi yidi yarde ndiyam.;;أريد شرب الما
 FUC-180;FUC-L03-04;2;13;phrase;;;Mi andi gorko oo.;;أعرف هذا الرجل;document ENS;source_ENS_a_relire;PHR-FUC-00056;جمل_بسيطة_من_بولار.docx;phrase 56
 FUC-181;FUC-L03-04;2;14;phrase;;;Mi winndude innde am.;;أنا أكتب اسمي;document ENS;source_ENS_a_relire;PHR-FUC-00065;جمل_بسيطة_من_بولار.docx;phrase 65
 FUC-182;FUC-L03-04;3;1;replique_dialogue;4;A;Miɗo yiɗi ñaamde.;مِذُو يِذِي نْيَامْدِي.;أريد أن آكل.;document ENS;corrige_fuuta_tooro;PHR-FUC-00209;محادثات_بولار.docx;dialogue 4, réplique 9
-FUC-183;FUC-L03-04;3;2;replique_dialogue;4;B;Ar ñaamen!;أَرْ نْيَامِينْ!;تعال لنأكل!;document ENS;corrige_fuuta_tooro;PHR-FUC-00210;محادثات_بولار.docx;dialogue 4, réplique 10
+FUC-183;FUC-L03-04;3;2;replique_dialogue;4;B;Ar ñaamen!;أَرْ نْيَامِيـنْ!;تعال لنأكل!;document ENS;corrige_fuuta_tooro;PHR-FUC-00210;محادثات_بولار.docx;dialogue 4, réplique 10
 FUC-184;FUC-L03-04;3;3;replique_dialogue;5;A;Wallam, mawnam.;وَالَّامْ، مَوْنَمْ.;ساعدني يا أخي.;document ENS;corrige_fuuta_tooro;PHR-FUC-00211;محادثات_بولار.docx;dialogue 5, réplique 11
-FUC-185;FUC-L03-04;3;4;replique_dialogue;5;B;Ko woni? mi waali-ma.;كُو وُونِي؟ مِي وَالِي-مَا.;ماذا هناك؟ سأساعدك.;document ENS;source_ENS_a_relire;PHR-FUC-00212;محادثات_بولار.docx;dialogue 5, réplique 12
+FUC-185;FUC-L03-04;3;4;replique_dialogue;5;B;Ko woni? Mi wallat-ma.;كُو وُونِي؟ مِي وَالَّتْ-مَا.;ماذا هناك؟ سأساعدك.;document ENS;corrige_fuuta_tooro;PHR-FUC-00212;محادثات_بولار.docx;dialogue 5, réplique 12
 FUC-186;FUC-L03-04;3;5;replique_dialogue;7;A;Imma, yaaw!;إِيـمَّا، يَاوْ!;اِنهض، أسرع!;document ENS;source_ENS_a_relire;PHR-FUC-00215;محادثات_بولار.docx;dialogue 7, réplique 15
-FUC-187;FUC-L03-04;3;6;replique_dialogue;7;B;Mi ummi-ma jooni.;مِي أُومِّي-مَا جُونِي.;لقد نهضتُ الآن.;document ENS;source_ENS_a_relire;PHR-FUC-00216;محادثات_بولار.docx;dialogue 7, réplique 16
+FUC-187;FUC-L03-04;3;6;replique_dialogue;7;B;Mi ummiima jooni.;مِي أُومِّيمَا جُونِي.;لقد نهضتُ الآن.;document ENS;corrige_fuuta_tooro;PHR-FUC-00216;محادثات_بولار.docx;dialogue 7, réplique 16
 FUC-188;FUC-L03-04;3;7;replique_dialogue;8;A;Hol mo nji-daa?;هُولْ مُو نْجِي-دَا؟;مَن رأيت؟;document ENS;source_ENS_a_relire;PHR-FUC-00217;محادثات_بولار.docx;dialogue 8, réplique 17
 FUC-189;FUC-L03-04;3;8;replique_dialogue;8;B;Nji-mi ko baaba-ma.;نْجِي-مِي كُو بَابَا-مَا.;رأيتُ أباك.;document ENS;source_ENS_a_relire;PHR-FUC-00218;محادثات_بولار.docx;dialogue 8, réplique 18
 FUC-190;FUC-L04-01;1;1;mot;;;Ɗoo;ذو;هنا;document ENS;source_ENS_a_relire;ENS-FUC-04-01;قاموس_بولار_للمبتدئين_والتربويين.docx;Annee_1_Theme_4
@@ -366,9 +366,9 @@ FUC-364;FUC-L06-04;2;18;phrase;;;Itto deftere dow taabal.;;انزع الكتاب
 FUC-365;FUC-L06-04;2;19;phrase;;;Faaminde jannde suka be.;;تفهيم الدرس للشباب;document ENS;corrige_fuuta_tooro;PHR-FUC-00150;جمل_بسيطة_من_بولار.docx;phrase 150
 FUC-366;FUC-L06-04;3;1;replique_dialogue;11;Professeur;Deeyin-ee jooni.;دِيـيِـينْ-إِي جُونِي.;اصمتوا (اهدأوا) الآن.;document ENS;source_ENS_a_relire;PHR-FUC-00223;محادثات_بولار.docx;dialogue 11, réplique 23
 FUC-367;FUC-L06-04;3;2;replique_dialogue;11;Élèves;Eey jannginoowo.;إِي جَنّْغِينُووُو.;نعم يا أستاذ.;document ENS;corrige_fuuta_tooro;PHR-FUC-00224;محادثات_بولار.docx;dialogue 11, réplique 24
-FUC-368;FUC-L06-04;3;3;replique_dialogue;14;Professeur;Woto ñeebe! naat.;وُوتُو نْيِيـبِي! نَاتْ.;لا تتأخر! ادخل.;document ENS;source_ENS_a_relire;PHR-FUC-00229;محادثات_بولار.docx;dialogue 14, réplique 29
+FUC-368;FUC-L06-04;3;3;replique_dialogue;14;Professeur;Woto neeɓ! Naat.;وُوتُو نِيبْ! نَاتْ.;لا تتأخر! ادخل.;document ENS;corrige_fuuta_tooro;PHR-FUC-00229;محادثات_بولار.docx;dialogue 14, réplique 29
 FUC-369;FUC-L06-04;3;4;replique_dialogue;14;Élève;Yaafo mi jannginoowo.;يَافُو مِي جَنّْغِينُووُو.;اعتذر (طلبت العفو) يا أستاذ.;document ENS;corrige_fuuta_tooro;PHR-FUC-00230;محادثات_بولار.docx;dialogue 14, réplique 30
-FUC-370;FUC-L06-04;3;5;replique_dialogue;16;Professeur;Laabal taabal-ma.;لَابَالْ تَاْبَالْ-مَا.;نظف طاولتك.;document ENS;source_ENS_a_relire;PHR-FUC-00233;محادثات_بولار.docx;dialogue 16, réplique 33
+FUC-370;FUC-L06-04;3;5;replique_dialogue;16;Professeur;Laɓɓin taabal maa.;لَبِّينْ تَابَالْ مَا.;نظف طاولتك.;document ENS;corrige_fuuta_tooro;PHR-FUC-00233;محادثات_بولار.docx;dialogue 16, réplique 33
 FUC-371;FUC-L06-04;3;6;replique_dialogue;16;Élève;Mi moosti defte ɗe.;مِي مُوسْتِي دِفْتِي ضِي.;رتبتُ الكتب.;document ENS;source_ENS_a_relire;PHR-FUC-00234;محادثات_بولار.docx;dialogue 16, réplique 34
 FUC-372;FUC-L06-04;3;7;replique_dialogue;20;Professeur;Uddu damal ngal.;أُودُّو دَامَالْ نْغَال.;أغلق الباب.;document ENS;source_ENS_a_relire;PHR-FUC-00241;محادثات_بولار.docx;dialogue 20, réplique 41
 FUC-373;FUC-L06-04;3;8;replique_dialogue;20;Élève;Haa yeeso, jam tan.;هَا يِيسُو، جَمْ تَنْ.;إلى اللقاء، سلام فقط.;document ENS;corrige_fuuta_tooro;PHR-FUC-00242;محادثات_بولار.docx;dialogue 20, réplique 42
@@ -564,7 +564,7 @@ FUC-573;FUC-L11-02;1;5;expression;;;Baaba: Eey;;الوالد: نعم;corpus (non
 FUC-575;FUC-L11-02;1;6;expression;;;Foto neɗɗo;;صُوْرَةٌ شَخْصِيّةٌ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02895;Classeur1.csv (arabic_pulaar.csv);PUL-1671
 FUC-576;FUC-L11-03;1;1;expression;;;Janngude ngam jaŋde;;القراءة من أجل التثقيف;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02057;Classeur1.csv (arabic_pulaar.csv);PUL-0824
 FUC-577;FUC-L11-03;1;2;expression;;;Porogaraam belɗo, yuɓɓondirɗo.;;بَرْنامَجٌ لَطِيفٌ وَمُرَتَّبٌ.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02851;Classeur1.csv (arabic_pulaar.csv);PUL-1626
-FUC-578;FUC-L11-03;1;3;expression;;;Cukalel: Jam hiiri!;;الطفل: صباح النور!;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02861;Classeur1.csv (arabic_pulaar.csv);PUL-1636
+FUC-578;FUC-L11-03;1;3;expression;;;Cukalel: Jam hiiri!;;الطفل: مساء الخير!;corpus (non vérifié);corrige_fuuta_tooro;PHR-FUC-02861;Classeur1.csv (arabic_pulaar.csv);PUL-1636
 FUC-579;FUC-L11-03;1;4;expression;;;Baaba: On njaaraama;;الوالد: إلى اللقاء;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02885;Classeur1.csv (arabic_pulaar.csv);PUL-1660
 FUC-580;FUC-L11-03;1;5;expression;;;Seede adres hoɗorde;;إِثْبَاتُ عُنْوَانِ السَّكَنِ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02897;Classeur1.csv (arabic_pulaar.csv);PUL-1673
 FUC-581;FUC-L11-03;2;1;phrase;;;Binndol ko waktu gooto;;الكتابةُ ساعةٌ واحدة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02069;Classeur1.csv (arabic_pulaar.csv);PUL-0836
@@ -574,7 +574,7 @@ FUC-584;FUC-L11-03;2;4;phrase;;;Cukalel: Ko mi Misiranaajo;;الطفل: أنا �
 FUC-585;FUC-L11-03;2;5;phrase;;;"""Gooto, ɗiɗo, tati, nayi"".";;"""واحد، اثنان، ثلاثة، أربعة""";corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02491;Classeur1.csv (arabic_pulaar.csv);PUL-1265
 FUC-586;FUC-L11-03;2;6;phrase;;;Jaagorɗo oo: A jaaraama!;;الْمُعَلِّمُ : أَهْلًا وَسَهْلًا بِكُمْ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02832;Classeur1.csv (arabic_pulaar.csv);PUL-1607
 FUC-587;FUC-L11-03;2;7;phrase;;;Almuɓɓe: On njaaraama, jannginoowo!;;الطُّلّابُ: أَهْلًا بِكُمْ يا أُسْتَاذُ;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02833;Classeur1.csv (arabic_pulaar.csv);PUL-1608
-FUC-588;FUC-L11-03;2;8;phrase;;;Gardiiɗo kisal: Jam hiiri!;;رجل الأمن: صباح الخير!;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02860;Classeur1.csv (arabic_pulaar.csv);PUL-1635
+FUC-588;FUC-L11-03;2;8;phrase;;;Gardiiɗo kisal: Jam hiiri!;;رجل الأمن: مساء الخير!;corpus (non vérifié);corrige_fuuta_tooro;PHR-FUC-02860;Classeur1.csv (arabic_pulaar.csv);PUL-1635
 FUC-589;FUC-L11-03;2;9;phrase;;;Gardiiɗo kisal: On njaaraama.;;رجل الأمن: إلى اللقاء.;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02886;Classeur1.csv (arabic_pulaar.csv);PUL-1661
 FUC-590;FUC-L11-03;2;10;phrase;;;Miɗo wiyee Khalid Mahmuud;;اسْمِي خَالِد مَحْمُود;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02801;Classeur1.csv (arabic_pulaar.csv);PUL-1576
 FUC-591;FUC-L11-03;2;11;phrase;;;Ustugol kuutoragol kaɓirɗe binndaaɗe;;التقليل من عمليّة استخدام المواد المطبوعة;corpus (non vérifié);A_valider_locuteur_natif;PHR-FUC-02100;Classeur1.csv (arabic_pulaar.csv);PUL-0867
